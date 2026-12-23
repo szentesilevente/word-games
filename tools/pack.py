@@ -7,5 +7,5 @@ def pack(dst,items):
             p=os.path.join(R,d)
             for f in ([p] if os.path.isfile(p) else [os.path.join(p,x) for x in sorted(os.listdir(p))]):
                 if os.path.isfile(f) and not f.endswith('source.zip' if 'source' in dst else '\0'): z.write(f,os.path.relpath(f,os.path.join(R,'docs') if d=='docs' and 'pwa' in dst else R))
-pack(os.path.join(R,'docs','source.zip'),['src','tools','build.js','README.md','LICENSE.txt','THIRD-PARTY.txt']+['docs/icon-%d.png'%n for n in(180,192,512)])
+pack(os.path.join(R,'docs','source.zip'),['src','src/de','tools','build.js','README.md','LICENSE.txt','THIRD-PARTY.txt']+['docs/icon-%d.png'%n for n in(180,192,512)])
 pack(os.path.join(R,'five-letters-pwa.zip'),['docs'])

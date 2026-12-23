@@ -1,6 +1,6 @@
 /* ==== Word Weave: find theme words on a 6x8 board ==== */
-const PUZ=JSON.parse(`/*WEAVE*/`),EXTRA=new Set(`/*WEAVEWORDS*/`.split(' ')),W=6,CELLS=48;
-S.w=S.w||{mode:'daily',daily:null,free:null,stats:{played:0,streak:0,max:0,last:0,hints:0,clean:0}};
+const W=6,CELLS=48;
+S.w=S.w||blank().w;
 const wNew=(no,i)=>({no,i,clue:PUZ[i].clue,log:[],bonus:[],credit:0,hint:null,last:'',done:false});
 const wDaily=n=>((n-1)%PUZ.length+PUZ.length)%PUZ.length;
 function wEnsure(){
@@ -103,7 +103,7 @@ $('w-grid').addEventListener('keydown',e=>{
 });
 function wWords(){
   const g=wG(),p=wP(),f=wFound(),box=$('w-list');box.replaceChildren();
-  const list=(title,ws)=>{if(!ws.length)return;const u=el('ul','',{className:'words'});u.append(...ws.map(w=>{const s=wShort(w)||lookup(w)?.short,li=el('li',''),b=el('button','',{onclick:()=>openWord(w,wShort(w))});b.append(el('b',w),el('span',s||'no Hungarian entry',{lang:s?'hu':'en'}));li.append(b);return li}));box.append(el('h3',title),u)};
+  const list=(title,ws)=>{if(!ws.length)return;const u=el('ul','',{className:'words'});u.append(...ws.map(w=>{const s=wShort(w)||lookup(w)?.short,li=el('li',''),b=el('button','',{onclick:()=>openWord(w,wShort(w))});b.append(el('b',spell(w)),el('span',s||'no Hungarian entry',{lang:s?'hu':'en'}));li.append(b);return li}));box.append(el('h3',title),u)};
   const span=p.words[0][0];
   if(f.includes(span))list('Span word',[span]);list('Theme words',f.filter(w=>w!==span));list('Other words',g.bonus);
   if(!f.length&&!g.bonus.length)box.append(el('p','You have not found any words yet.'));
@@ -111,10 +111,10 @@ function wWords(){
 }
 function wStats(){
   const t=S.w.stats,live=t.last>=today()-1?t.streak:0;
-  return'<div class="nums">'+[[t.played,'Solved'],[t.clean,'Without hints'],[live,'Current streak'],[t.max,'Best streak']].map(([n,l])=>`<div><b class="num">${n}</b><span>${l}</span></div>`).join('')+`</div><p>${t.played?(t.hints/t.played).toFixed(1):0} hints per puzzle on average.</p><p class="note">Counts daily puzzles only.</p>`;
+  return'<div class="nums">'+[[t.played,'Solved'],[t.clean,'Without hints'],[live,'Current streak'],[t.max,'Best streak']].map(([n,l])=>`<div><b class="num">${n}</b><span>${l}</span></div>`).join('')+`</div><p>${t.played?(t.hints/t.played).toFixed(1):0} hints per puzzle on average.</p><p class="note">Counts ${LANGS[LANG].name} daily puzzles only.</p>`;
 }
 $('w-strip').onclick=()=>openWord(wG().last,wShort(wG().last));
 $('w-hint').onclick=wHint;$('w-count').onclick=wWords;
 $('w-share').onclick=async()=>{const g=wG(),span=wP().words[0][0],m=g.log.map(x=>x==='?'?'💡':x===span?'🟡':'🔵');let t='';for(let i=0;i<m.length;i+=4)t+='\n'+m.slice(i,i+4).join('');
-  wSay(await copy(`Word Weave ${g.no?'No. '+g.no:'practice'}\n“${g.clue}”${t}`)?'Result copied':'Copying is blocked here')};
+  wSay(await copy(`Word Weave${LANG==='en'?'':' '+LANGS[LANG].name} ${g.no?'No. '+g.no:'practice'}\n“${g.clue}”${t}`)?'Result copied':'Copying is blocked here')};
 $('w-next').onclick=()=>{if(S.w.free.done)S.w.free=wNew(0,wPick([S.w.free.i]));setMode('free')};

@@ -106,6 +106,10 @@ input[type=checkbox]:checked{background:var(--hit)}input[type=checkbox]:checked:
 .btn{display:block;width:100%;background:var(--ink);color:var(--bg);margin:8px 0}.btn.go{background:var(--hit);color:var(--hitink)}
 label[for=bk-code]{display:block;margin-top:16px;font-weight:600}
 textarea{display:block;width:100%;margin-top:6px;padding:10px;font:16px/1.35 ui-monospace,monospace;background:var(--tile);color:var(--ink);border:2px solid var(--line);border-radius:10px;resize:vertical;overflow-wrap:anywhere}
+body:not(.de) p.de{display:none}
+.de #kb>div{gap:clamp(2px,.9vw,5px)}.de .key{min-width:0;font-size:clamp(17px,5vw,20px)}.de .key.wide{flex-grow:1.4;font-size:clamp(12px,3.6vw,15px)}
+@media(max-width:400px){.de footer.f{padding-inline:4px}nav{gap:4px}nav button{padding-inline:8px}nav button:first-child{margin-left:-8px}#swap{padding-inline:12px}}
+#lang{font:700 15px Gabarito,system-ui,sans-serif;min-height:38px;min-width:0;margin-left:auto;padding:4px 6px;border:2px solid var(--line);border-radius:12px;background:var(--tile);color:var(--ink)}
 /*WEAVECSS*/
 </style>
 </head>
@@ -117,12 +121,12 @@ textarea{display:block;width:100%;margin-top:6px;padding:10px;font:16px/1.35 ui-
   <button id="b-list" aria-label="My words"><svg class="i" viewBox="0 0 24 24"><path d="M12 6C10 4 6 4 3 4.500v14C6 18 10 18 12 20c2-2 6-2 9-1.500v-14C18 4 14 4 12 6v14"/></svg></button>
   <button id="b-set" aria-label="Settings"><svg class="i" viewBox="0 0 24 24"><path d="M3 7h10M19 7h2M3 17h2M11 17h10"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button>
 </header>
-<nav><button id="m-daily">Daily</button><button id="m-free">Practice</button><button id="swap"></button></nav>
+<nav><button id="m-daily">Daily</button><button id="m-free">Practice</button><select id="lang" aria-label="Word language"><option value="en" aria-label="English">EN</option><option value="de" aria-label="German">DE</option></select><button id="swap"></button></nav>
 <main class="f"><div id="toast" role="status" aria-live="polite"></div><div id="say" aria-live="polite"></div><div id="board"></div></main>
 <footer class="f">
   <div id="kb"><button id="strip" class="strip" disabled></button></div>
   <section id="end" class="off">
-    <p id="verdict"></p><div class="word" id="answer" lang="en"></div>
+    <p id="verdict"></p><div class="word" id="answer"></div>
     <div id="hu" lang="hu"></div>
     <button id="full">Full dictionary entry</button>
     <div class="act"><button id="share">Share result</button><button id="next">Practice word</button></div>
@@ -133,25 +137,27 @@ textarea{display:block;width:100%;margin-top:6px;padding:10px;font:16px/1.35 ui-
   <div id="w-row"><button id="w-count"></button><button id="w-hint"><i></i><span></span></button><button id="w-share">Share</button><button id="w-next"></button></div></div></footer>
 
 <dialog id="d-help"><div class="in"><div class="top"><h2>How to play</h2></div>
-<p>Guess the hidden word in six tries. Each guess must be a real five-letter English word. After each guess, the tiles show how close you were.</p>
+<p>Guess the hidden word in six tries. Each guess must be a real five-letter <span class="ln">English</span> word. After each guess, the tiles show how close you were.</p>
 <div class="ex"><i class="tile hit">P</i><i class="tile">L</i><i class="tile">A</i><i class="tile">N</i><i class="tile">T</i></div>
 <p>P is in the word and in the right spot.</p>
 <div class="ex"><i class="tile">T</i><i class="tile near">I</i><i class="tile">G</i><i class="tile">E</i><i class="tile">R</i></div>
 <p>I is in the word but in another spot.</p>
 <div class="ex"><i class="tile">C</i><i class="tile">L</i><i class="tile">O</i><i class="tile miss">U</i><i class="tile">D</i></div>
 <p>U is not in the word.</p>
-<p>A new daily word arrives at midnight. Practice words are unlimited and don't affect your statistics. </p>
-<p>The Hungarian meaning of each guess appears above the keyboard. Tap it, or any guessed row, to open the full dictionary entry.</p></div></dialog>
+<p>A new daily word arrives at midnight. Practice words are unlimited and don't affect your statistics. Each language has its own games, statistics and word list.</p>
+<p class="de">Ä, Ö and Ü are letters of their own. ß is written as SS.</p>
+<p>The Hungarian meaning of each guess appears above the keyboard. Tap it, or any guessed row, to see more about the word.</p></div></dialog>
 
 <dialog id="d-help-w"><div class="in"><div class="top"><h2>How to play</h2></div>
 <p>Find all the words that fit the theme above the board. Together they use every letter exactly once.</p>
 <p>Drag through neighbouring letters in any direction, and change direction as often as you like. Or tap the letters one by one, then tap the last one again.</p>
 <p>Theme words turn blue. One of them is the <b>span word</b>: it describes the theme, touches two opposite sides of the board and turns yellow. It can be two words written together.</p>
 <p>Every three other words you find, of four letters or more, earn a hint. A hint circles the letters of one theme word. A second hint on the same word shows their order.</p>
-<p>The Hungarian meaning of each word you find appears below the board. Tap it to open the full dictionary entry.</p></div></dialog>
+<p>The Hungarian meaning of each word you find appears below the board. Tap it to see more about the word.</p>
+<p class="de">Ä, Ö and Ü are letters of their own. ß is written as SS. Words can be in any form, but nouns appear without their article.</p></div></dialog>
 <dialog id="d-found"><div class="in"><div class="top"><h2>Words found</h2></div><div id="w-list"></div></div></dialog>
 <dialog id="d-stats"><div class="in"><div class="top"><h2>Statistics</h2></div><div id="stats"></div></div></dialog>
-<dialog id="d-word"><div class="in"><div class="top"><h2 class="word" lang="en"></h2></div><div id="entry"></div></div></dialog>
+<dialog id="d-word"><div class="in"><div class="top"><h2 class="word"></h2></div><div id="entry"></div></div></dialog>
 <dialog id="d-list"><div class="in"><div class="top"><h2>My words</h2></div><p class="note">Words from your finished games, newest first.</p><ul id="list"></ul></div></dialog>
 <dialog id="d-set"><div class="in"><div class="top"><h2>Settings</h2></div>
 <label class="set" for="s-hard"><span>Hard mode<small>Revealed hints must be used in later guesses</small></span><input type="checkbox" id="s-hard"></label>
@@ -165,22 +171,37 @@ textarea{display:block;width:100%;margin-top:6px;padding:10px;font:16px/1.35 ui-
 <button id="bk-check" class="btn">Check code</button>
 <p id="bk-msg" role="status"></p>
 <button id="bk-ok" class="btn go" hidden>Replace progress on this device</button>
+<h3>Where the words come from</h3>
+<p><b>English.</b> Dictionary entries come from the English-Hungarian dictionary by Attila Vonyó and László Németh, version 1.0.0, 2003, as <a href="https://github.com/bAndie91/dict-vonyo-nemeth-qed">packaged by bAndie91</a>. It was shortened to the words that can occur in these games and their base forms and cleaned of repeats in December 2026.</p>
+<p>Short meanings of common words and theme words were written for these games with AI help. Those of rare words are the first senses in the dictionary. Guess list: an-array-of-english-words (MIT).</p>
+<p><b>German.</b> Guess list: <a href="https://github.com/enz/german-wordlist">german-wordlist by Markus Enzenberger</a> (CC0, public domain). The solutions, themes and Hungarian meanings were written for these games with AI help and may contain mistakes. There are no full dictionary entries, because no German-Hungarian dictionary with a clear free licence has been found yet.</p>
 <h3>About</h3>
-<p>Dictionary entries come from the English-Hungarian dictionary by Attila Vonyó and László Németh, version 1.0.0, 2003, as <a href="https://github.com/bAndie91/dict-vonyo-nemeth-qed">packaged by bAndie91</a>. It was shortened to the words that can occur in these games and their base forms and cleaned of repeats in December 2026.</p>
-<p>Short meanings of common words and theme words were written for these games with AI help. Those of rare words are the first senses in the dictionary.</p>
 <p>Five Letters and Word Weave are free software under the <!--LICENSE-->, version 2, and come with no warranty. You may copy, change and share them under the same licence. <!--SOURCE--></p>
-<p>Guess list: an-array-of-english-words (MIT). Typeface: Gabarito (SIL Open Font License). These games are not connected with The New York Times, Wordle or Strands.</p></div></dialog>
+<p>Typeface: Gabarito (SIL Open Font License). These games are not connected with The New York Times, Wordle or Strands.</p></div></dialog>
 
 <script>
 {
 /* Data, filled in by build.js */
-const MEAN=new Map(`/*ANSWERS*/`.trim().split('\n').map(l=>{const i=l.indexOf(':');return[l.slice(0,i),l.slice(i+1)]}));
-const ALLOWED=new Set(`/*ALLOWED*/`.match(/.{5}/g));
-const ANSWERS=[...MEAN.keys()];
-// word -> [short meaning, base word if inflected, full entry]
-const DICT=new Map(`/*DICT*/`.split('\n').map(l=>{const[w,...r]=l.split('\t');return[w,r]}));
+const RAW={/*DATA*/};
+const LANGS={en:{name:'English',keys:['qwertyuiop','asdfghjkl','>zxcvbnm<'],letters:/^[a-z]$/},de:{name:'German',keys:['qwertzuiopü','asdfghjklöä','>yxcvbnm<'],letters:/^[a-zäöü]$/}};
+// Same shuffled order on every device, so everyone gets the same daily word with no server.
+function shuffled(list){const a=[...list].sort();let s=20260101;const rnd=()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const packs={};
+// Unpacks one language on first use.
+function pack(l){
+  if(packs[l])return packs[l];
+  const r=RAW[l],MEAN=new Map(r.answers.split('\n').map(x=>{const i=x.indexOf(':');return[x.slice(0,i),x.slice(i+1)]})),ANSWERS=[...MEAN.keys()];
+  return packs[l]={MEAN,ANSWERS,ORDER:shuffled(ANSWERS),ALLOWED:new Set(r.allowed.match(/.{5}/g)),PUZ:JSON.parse(r.weave),EXTRA:new Set(r.extra.split(' ')),
+    // word -> [short meaning, base word if inflected, full entry (English) or correct spelling with article (German)]
+    DICT:new Map(r.dict.split('\n').map(x=>{const[w,...c]=x.split('\t');return[w,c]}))};
+}
+let LANG,MEAN,ANSWERS,ORDER,ALLOWED,PUZ,EXTRA,DICT;
+function useLang(l){LANG=l;({MEAN,ANSWERS,ORDER,ALLOWED,PUZ,EXTRA,DICT}=pack(l))}
+const spell=w=>LANG==='en'?w:DICT.get(w)?.[2]||w;
 function lookup(w){
   const e=DICT.get(w);if(!e)return null;
+  if(LANG!=='en')return{short:DICT.get(e[1]||w)[0],base:e[1],own:[],baseFull:[]};
   const own=e[2]?e[2].split(';;'):[],b=e[1]&&DICT.get(e[1]);
   return b?{short:b[0],base:e[1],own,baseFull:b[2]?b[2].split(';;'):[]}:{short:e[0]||MEAN.get(w),base:'',own,baseFull:[]};
 }
@@ -202,18 +223,20 @@ function hardError(guess,prev,answer){
   for(const c in need)if(guess.split(c).length-1<need[c])return`Guess must contain ${c.toUpperCase()}${need[c]>1?' '+need[c]+' times':''}`;
   return'';
 }
-// Same shuffled order on every device, so everyone gets the same daily word with no server.
-const ORDER=(()=>{const a=[...ANSWERS].sort();let s=20260101;const rnd=()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
-  for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a})();
 const today=()=>{const d=new Date();return Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,0,1))/864e5)+1};
 const dailyWord=n=>ORDER[((n-1)%ORDER.length+ORDER.length)%ORDER.length];
 const pick=not=>{let w;do w=ANSWERS[Math.floor(Math.random()*ANSWERS.length)];while(not.includes(w));return w};
 
 /* ---- State ---- */
 const KEY='five-letters-v1',$=id=>document.getElementById(id);
-let S={game:'five',mode:'daily',hard:false,contrast:false,daily:null,free:null,words:[],
-  stats:{played:0,won:0,streak:0,max:0,lastWin:0,dist:[0,0,0,0,0,0]}};
+// Progress of the language in use sits at the top level, that of the others in S.other.
+const blank=()=>({mode:'daily',daily:null,free:null,words:[],stats:{played:0,won:0,streak:0,max:0,lastWin:0,dist:[0,0,0,0,0,0]},
+  w:{mode:'daily',daily:null,free:null,stats:{played:0,streak:0,max:0,last:0,hints:0,clean:0}}});
+const progress=s=>Object.fromEntries(Object.keys(blank()).map(k=>[k,s[k]]));
+let S={game:'five',lang:'en',hard:false,contrast:false,...blank(),other:{}};
 try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
+if(!LANGS[S.lang])S.lang='en';
+useLang(S.lang);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const fresh=(answer,no)=>({answer,no,rows:[],cur:'',done:false,won:false,hard:S.hard});
 let busy=false;
@@ -224,8 +247,13 @@ function ensure(){
 const G=()=>S[S.mode];
 
 /* ---- Drawing ---- */
-const rowsKb=['qwertyuiop','asdfghjkl','>zxcvbnm<'];
-$('kb').insertAdjacentHTML('beforeend',rowsKb.map(r=>'<div>'+[...r].map(c=>c==='>'?'<button class="key wide" data-k="Enter">Enter</button>':c==='<'?'<button class="key wide" data-k="Backspace" aria-label="Delete letter"><svg class="i" viewBox="0 0 24 24"><path d="M8 5h13v14H8l-6-7zM12 9.500l5 5M17 9.500l-5 5"/></svg></button>':`<button class="key" data-k="${c}">${c}</button>`).join('')+'</div>').join(''));
+function drawKeys(){
+$('kb').querySelectorAll('div').forEach(d=>d.remove());
+$('kb').insertAdjacentHTML('beforeend',LANGS[LANG].keys.map(r=>'<div>'+[...r].map(c=>c==='>'?'<button class="key wide" data-k="Enter">Enter</button>':c==='<'?'<button class="key wide" data-k="Backspace" aria-label="Delete letter"><svg class="i" viewBox="0 0 24 24"><path d="M8 5h13v14H8l-6-7zM12 9.500l5 5M17 9.500l-5 5"/></svg></button>':`<button class="key" data-k="${c}">${c}</button>`).join('')+'</div>').join(''));
+document.body.classList.toggle('de',LANG==='de');$('lang').value=LANG;document.querySelector('.ln').textContent=LANGS[LANG].name;
+$('answer').lang=$('d-word').querySelector('h2').lang=LANG;
+}
+drawKeys();
 $('board').innerHTML=Array(6).fill('<div class="row" role="group">'+'<div class="tile"></div>'.repeat(5)+'</div>').join('');
 const rowEl=i=>$('board').children[i];
 const NAMES={hit:'correct',near:'wrong spot',miss:'not in word'};
@@ -247,28 +275,30 @@ function paintEnd(){
   const n=g.rows.length;
   $('verdict').textContent=g.won?(n===1?'Solved on the first try':`Solved in ${n} tries`):'Out of tries. The word was';
   $('answer').textContent=g.answer.toUpperCase();
-  $('hu').textContent=lookup(g.answer)?.short||'';
+  {const s=lookup(g.answer)?.short||'',a=spell(g.answer);$('hu').textContent=a===g.answer?s:`${a}: ${s}`}
+  $('full').hidden=LANG!=='en';
   $('next').textContent=S.mode==='free'?'Next word':'Practice word';
 }
 const el=(t,text,p={})=>Object.assign(document.createElement(t),{textContent:text},p);
 function fillStrip(b,w,hint,theme){
   const e=w&&lookup(w),short=theme||e?.short;b.disabled=!short;
   if(!w)b.replaceChildren(el('span',hint));
-  else if(!short)b.replaceChildren(el('span',`${w.toUpperCase()} is not in the Hungarian dictionary`));
-  else{b.replaceChildren(el('b',e?.base?`${w} (${e.base})`:w),el('span',short,{lang:'hu'}));b.insertAdjacentHTML('beforeend','<svg class="i" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>');b.setAttribute('aria-label',`${w}: ${short}. Open full dictionary entry`)}
+  else if(!short)b.replaceChildren(el('span',w.toUpperCase()+(LANG==='en'?' is not in the Hungarian dictionary':' has no Hungarian meaning here yet')));
+  else{b.replaceChildren(el('b',e?.base?`${w} (${spell(e.base)})`:spell(w)),el('span',short,{lang:'hu'}));b.insertAdjacentHTML('beforeend','<svg class="i" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>');b.setAttribute('aria-label',`${w}: ${short}. See more`)}
   if(!short)b.removeAttribute('aria-label');
 }
 const paintStrip=()=>fillStrip($('strip'),G().rows.at(-1),'The Hungarian meaning of your guess appears here');
 function openWord(w,theme){
-  const e=lookup(w),box=$('entry');$('d-word').querySelector('h2').textContent=w;box.replaceChildren();
+  const e=lookup(w),box=$('entry');$('d-word').querySelector('h2').textContent=spell(w);box.replaceChildren();
   const list=(title,a)=>{const u=el('ul','',{lang:'hu'});u.append(...a.map(x=>el('li',x)));box.append(el('h3',title),u)};
-  if(!e)box.append(el('p','This word is accepted as a guess, but it has no entry in the Hungarian dictionary.'));
+  if(!e)box.append(el('p',LANG==='en'?'This word is accepted as a guess, but it has no entry in the Hungarian dictionary.':'This word is accepted, but it has no Hungarian meaning here yet.'));
   else{
-    if(e.base)box.append(el('p',`A form of “${e.base}”`,{className:'note'}));
+    if(e.base)box.append(el('p',`A form of “${spell(e.base)}”`,{className:'note'}));
     box.append(el('p',theme||e.short,{className:'short',lang:'hu'}));
     if(e.base&&e.baseFull.length)list(`Full entry for “${e.base}”`,e.baseFull);
     if(e.own.length)list(e.base?`Separate entry for “${w}”`:'Full dictionary entry',e.own);
-    if(!e.own.length&&!e.baseFull.length)box.append(el('p','The dictionary has no longer entry for this word.',{className:'note'}));
+    if(LANG!=='en')box.append(el('p','Meaning written for these games with AI help. There are no full dictionary entries for German yet.',{className:'note'}));
+    else if(!e.own.length&&!e.baseFull.length)box.append(el('p','The dictionary has no longer entry for this word.',{className:'note'}));
     else box.append(el('p','Vonyó–Németh English-Hungarian dictionary',{className:'note'}));
   }
   $('d-word').showModal();$('d-word').scrollTop=0;
@@ -296,7 +326,7 @@ function press(k){
   const g=G();if(busy||g.done)return;
   if(k==='Enter')return void submit();
   if(k==='Backspace')g.cur=g.cur.slice(0,-1);
-  else if(/^[a-z]$/.test(k)&&g.cur.length<5)g.cur+=k;else return;
+  else if(LANGS[LANG].letters.test(k)&&g.cur.length<5)g.cur+=k;else return;
   save();paintRow(g.rows.length,g.cur);
   if(k!=='Backspace')rowEl(g.rows.length).children[g.cur.length-1].classList.add('pop');
 }
@@ -326,10 +356,15 @@ function finish(g){
   else t.streak=0;
 }
 function setMode(m){if(busy)return;sel=[];if(S.game==='weave')S.w.mode=m;else S.mode=m;ensure();wEnsure();save();paint()}
+function setLang(l){
+  if(busy||l===S.lang||!LANGS[l]){$('lang').value=S.lang;return}
+  const next={...blank(),...S.other[l]};S.other[S.lang]=progress(S);delete S.other[l];
+  Object.assign(S,next,{lang:l});useLang(l);drawKeys();sel=[];ensure();wEnsure();save();paint();
+}
 function setGame(g){if(busy)return;S.game=g;setMode(g==='weave'?S.w.mode:S.mode)}
 function shareText(){
   const g=G(),sq=S.contrast?{hit:'🟧',near:'🟦',miss:'⬛'}:{hit:'🟩',near:'🟨',miss:'⬛'};
-  return`Five Letters ${S.mode==='daily'?'No. '+g.no:'practice'} ${g.won?g.rows.length:'X'}/6${g.hard?'*':''}\n\n`+g.rows.map(w=>score(w,g.answer).map(r=>sq[r]).join('')).join('\n');
+  return`Five Letters${LANG==='en'?'':' '+LANGS[LANG].name} ${S.mode==='daily'?'No. '+g.no:'practice'} ${g.won?g.rows.length:'X'}/6${g.hard?'*':''}\n\n`+g.rows.map(w=>score(w,g.answer).map(r=>sq[r]).join('')).join('\n');
 }
 async function copy(t){
   try{await navigator.clipboard.writeText(t);return true}catch{}
@@ -341,11 +376,11 @@ function drawStats(){
   if(S.game==='weave'){$('stats').innerHTML=wStats();return}
   const t=S.stats,live=t.lastWin>=today()-1?t.streak:0,top=Math.max(1,...t.dist),d=S.daily;
   $('stats').innerHTML='<div class="nums">'+[[t.played,'Played'],[t.played?Math.round(t.won/t.played*100):0,'Win %'],[live,'Current streak'],[t.max,'Best streak']].map(([n,l])=>`<div><b class="num">${n}</b><span>${l}</span></div>`).join('')+'</div><h3>Tries needed</h3>'+
-  t.dist.map((n,i)=>`<div class="bar${d.won&&d.rows.length===i+1?' last':''}"><span>${i+1}</span><b style="width:${n/top*100}%">${n}</b></div>`).join('')+'<p class="note">Counts daily words only.</p>';
+  t.dist.map((n,i)=>`<div class="bar${d.won&&d.rows.length===i+1?' last':''}"><span>${i+1}</span><b style="width:${n/top*100}%">${n}</b></div>`).join('')+'<p class="note">Counts '+LANGS[LANG].name+' daily words only.</p>';
 }
 function drawList(){
   const ws=S.words.filter(w=>DICT.has(w));
-  $('list').replaceChildren(...(ws.length?ws.map(w=>{const li=el('li',''),b=el('button','',{onclick:()=>openWord(w)});b.append(el('b',w),el('span',lookup(w).short,{lang:'hu'}));li.append(b);return li}):[el('li','Finish a game and its word will appear here.')]));
+  $('list').replaceChildren(...(ws.length?ws.map(w=>{const li=el('li',''),b=el('button','',{onclick:()=>openWord(w)});b.append(el('b',spell(w)),el('span',lookup(w).short,{lang:'hu'}));li.append(b);return li}):[el('li','Finish a game and its word will appear here.')]));
 }
 for(const d of document.querySelectorAll('dialog')){
   const b=document.createElement('button');b.setAttribute('aria-label','Close');b.innerHTML='<svg class="i" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg>';b.onclick=()=>d.close();d.querySelector('.top').append(b);
@@ -360,6 +395,7 @@ $('s-hard').onchange=e=>{
   for(const g of[S.daily,S.free])if(!g.done){if(!on||!g.rows.length)g.hard=on;else later=true}
   save();paint();if(later)$('offline').textContent='Hard mode applies from your next game, because one has already started.';
 };
+$('lang').onchange=e=>{setLang(e.target.value);e.target.blur()};
 $('m-daily').onclick=()=>setMode('daily');$('m-free').onclick=()=>setMode('free');
 $('next').onclick=()=>{if(S.free.done)S.free=fresh(pick([dailyWord(today()),...S.words.slice(0,100)]),0);setMode('free')};
 $('share').onclick=async()=>toast(await copy(shareText())?'Result copied':'Copying is blocked here');
@@ -367,10 +403,11 @@ $('strip').onclick=()=>openWord(G().rows.at(-1));$('full').onclick=()=>openWord(
 $('board').addEventListener('click',e=>{const w=e.target.closest('.row')?.dataset.w;if(w)openWord(w)});
 $('kb').addEventListener('click',e=>{const k=e.target.closest('.key');if(k)press(k.dataset.k)});
 addEventListener('keydown',e=>{
-  if(S.game==='weave'||e.ctrlKey||e.metaKey||e.altKey||document.querySelector('dialog[open]'))return;
+  if(e.target.id==='lang'||S.game==='weave'||e.ctrlKey||e.metaKey||e.altKey||document.querySelector('dialog[open]'))return;
   if(e.key==='Enter'){const b=document.activeElement?.closest?.('button');if(b&&!b.matches('.key'))return;const row=document.activeElement?.closest?.('.row');if(row?.dataset.w)return openWord(row.dataset.w);e.preventDefault();if(e.repeat)return}
   const k=e.key.length===1?e.key.toLowerCase():e.key;
-  if(/^[a-z]$/.test(k))document.activeElement?.blur(); // typing moves on from a focused button, so Enter submits
+  if(LANG==='de'&&k==='ß'){press('s');return press('s')}
+  if(LANGS[LANG].letters.test(k))document.activeElement?.blur(); // typing moves on from a focused button, so Enter submits
   press(k);
 });
 // A phone may keep the app open overnight: switch to the new daily word on return.

@@ -1,0 +1,908 @@
+ein:egy|eine,einen,einem,einer,eines
+sein:van, létezik; az ő ...-ja|seid,sind,waren,warst,wäre,wären,wärst,seien,seine,seiner,seinem,seinen,seines,gewesen
+haben:van neki, birtokol|habe,habt,hast,hatte,hatten,hättest,hätte,hätten,gehabt,hattest
+werden:válik vmivé; jövő idő segédigéje|werde,wirst,wird,wurde,wurden,würde,würden,worden
+können:tud, képes|kann,kannst,konnte,konnten,könnt,könnte,könnten
+müssen:kell, muszáj|muss,musst,müsst,musste,mussten,müsste,müssten
+sollen:kell(ene), illik|soll,sollst,sollt,sollte,sollten
+wollen:akar|will,willst,wollt,wollte,wollten
+dürfen:szabad neki|darf,darfst,durfte,durften,dürfte,dürften,dürft
+wissen:tud (ismer tényt)|weiss,weisst,wusste,wussten,wüsste
+sich:maga, magát
+auch:is, szintén
+dass:hogy
+aber:de
+nach:után; felé
+noch:még
+wenn:ha; amikor
+oder:vagy
+über:felett; át; -ról, -ről
+mehr:több
+hier:itt
+doch:mégis, de igen
+dieser:ez|diese,diesen,diesem,dieses,dies
+wieder:ismét
+kein:semmilyen, nem egy|keine,keinen,keinem,keiner,keines,keins
+alle:mind, mindenki|allem,allen,aller,alles
+sehr:nagyon
+ihr:ti; az ő ...-ja|ihre,ihren,ihrem,ihrer,ihres
+mein:az én ...-m|meine,meinen,meinem,meiner,meines
+dein:a te ...-d|deine,deinen,deinem,deiner,deines
+euer:a ti ...-tok|eure,euren,eurem,eurer,eures
+unser:a mi ...-nk|unsre,unsere,unseren,unserem,unserer
+also:tehát, vagyis
+viel:sok|viele,vielen,vieler,vieles,vielem
+die Zeit:idő|zeiten
+ganz:egész, egészen|ganze,ganzen,ganzer,ganzes
+machen:csinál|macht
+denn:mert
+ohne:nélkül
+weil:mert
+beim:-nál, -nél (bei dem)
+zwei:kettő
+seit:óta
+selbst:maga; még ... is
+kommen:jön|kommt,kommst,kam,kamen,kamst,käme,kämen
+nichts:semmi
+das Jahr:év|jahre,jahren,jahres
+dort:ott
+gerade:éppen; egyenes
+neu:új|neue,neuen,neuer,neues,neuem,neuere
+erst:csak, először
+lassen:hagy, enged|lasst,lässt,liess,liessen,lass,lasse
+anderer:másik|andere,anderen,anderes,anderem,andrer
+weiter:tovább
+der Mann:férfi; férj|männer,mannes
+wohl:valószínűleg; jól
+drei:három
+dazu:ahhoz, hozzá
+stehen:áll|steht,stehe,stehst,stand,standen,stünde
+das Ende:vég
+gut:jó|gute,guten,guter,gutes,gutem
+einmal:egyszer
+die Frau:nő, asszony; feleség|frauen
+die Welt:világ|welten
+der Dank:köszönet
+danke:köszönöm
+danken:megköszön|dankt,dankte
+etwa:körülbelül
+finden:talál|finde,findet,fand,fanden,fände,funden
+das Kind:gyerek|kinder,kindes,kindern
+das Geld:pénz|gelder
+gleich:mindjárt; egyforma
+der Teil:rész|teile,teilen,teils
+fast:majdnem
+die Arbeit:munka
+arbeiten:dolgozik
+der Erste:első|erste,ersten,erster,erstes,erstem
+zurück:vissza
+jedoch:azonban
+klar:világos, tiszta|klare,klarer,klaren,klares
+das Paar:pár|paare
+liegen:fekszik|liegt,liege,liegst,lag,lagen,läge
+welcher:melyik|welche,welches,welchen,welchem
+einige:néhány|einiger,einiges,einigen
+der Fall:eset; esés|fälle,fällen
+fallen:esik|fällt,falle,fielen,fiel,fällst
+sicher:biztos, biztonságos
+darauf:azon, arra
+nein:nem
+zwar:ugyan, bár
+jemand:valaki
+spät:késő|späte,später,späten
+heißen:hívják (vhogyan)|heisst,heisse,hiess,hiessen
+fragen:kérdez|fragt,frage,fragte
+das Land:ország; vidék|länder,landes,lande
+landen:leszáll, landol
+nehmen:vesz, fog|nimmt,nehme,nehmt,nahm,nahmen,nimmst,nimm,nähme
+vier:négy|viert,vierte
+kurz:rövid|kurze,kurzen,kurzer,kurzes
+morgen:holnap
+der Morgen:reggel
+der Euro:euró|euros
+das Haus:ház|hause,häuser,hauses,häusern
+hausen:nyomorúságosan lakik
+das Bild:kép|bilder,bildes,bildern
+bilden:képez, alkot
+bleiben:marad|bleib,bleibe,bleibt,bleibst,blieb,blieben,bliebe
+weit:messze, távoli|weite,weiten,weites
+eben:éppen; sík|ebene,ebenen
+glauben:hisz, gondol|glaub,glaube,glaubt,glaubte
+leider:sajnos
+der Tag:nap (24 óra)|tage,tagen,tages
+kaum:alig
+der Name:név|namen
+halten:tart; megáll|hält,halte,haltet,hielt,hielten,hältst
+allein:egyedül
+direkt:közvetlen
+echt:valódi, igazi|echte,echten,echter,echtes
+zeigen:mutat|zeigt,zeige,zeigte
+lang:hosszú|langer,langes,langen,langem,länger
+eher:inkább; korábban
+hinter:mögött
+alt:öreg, régi|alte,alten,altes,altem,älter,ältere
+bald:nemsokára
+jung:fiatal|junge,jungen,junger,junges,jünger
+der Junge:fiú|jungs
+lieb:kedves|lieber,lieben,liebes,liebem
+sofort:azonnal
+danach:azután
+damals:akkoriban
+fünf:öt|fünfte
+gelten:érvényes, számít|gilt,gelte,galt,galten
+die Person:személy
+schwer:nehéz|schwere
+egal:mindegy
+hoch:magas|hohe,hohen,hoher,hohes,hohem,höher,höchst
+der Letzte:utolsó|letzte,letzten,letzter,letztes
+der Anfang:kezdet
+oben:fent
+rund:kerek; körülbelül|runde,runden,runder
+bisher:eddig
+die Eltern:szülők
+der Gott:isten|götter,gottes
+das Auge:szem|augen
+besser:jobb
+der Beste:legjobb|beste,besten,bester,bestes,bestem
+denken:gondol(kodik)|denkt,denke,denkst,dachte,dachten
+die Gruppe:csoport
+der Herr:úr|herrn,herren
+leicht:könnyű|leichte
+der Film:film|filme,filmen,films
+filmen:filmez
+laut:hangos; vmi szerint|laute,lauten,lauter,lautes
+stellen:állít, tesz
+das Team:csapat|teams
+das Ding:dolog|dinge,dingen
+früher:korábban
+die Stelle:hely; állás
+das Wort:szó|worte,worten,wörter,wortes
+bringen:hoz, visz|bringt,bringe,brachte
+der Mensch:ember
+fahren:megy (járművel), vezet|fährt,fahre,fahrt,fuhr,fuhren,fährst
+fest:szilárd, szoros|feste,festen,fester,festes
+das Fest:ünnep|feste
+die Form:forma|formen
+frei:szabad|freie,freien,freier,freies
+die Idee:ötlet|ideen
+raus:ki, kifelé
+rein:tiszta; be, befelé|reine,reinen,reiner,reines
+super:szuper
+die Wahl:választás|wahlen
+der Wert:érték|werte,werten,wertes
+wert:érdemes
+folgen:követ|folgt,folge,folgte
+führen:vezet|führt,führe,führte
+helfen:segít|hilft,helft,helfe,hilf,half,halfen,hilfst
+kosten:kerül (vmennyibe); megkóstol
+obwohl:bár, noha
+suchen:keres|sucht,suche,suchte
+das Ziel:cél|ziele,zielen
+der Erfolg:siker
+die Lage:helyzet; fekvés
+laufen:fut; megy|läuft,laufe,lauft,lief,liefen,läufst
+voll:tele|volle,vollen,voller,volles
+wann:mikor
+die Klasse:osztály
+die Stimme:hang; szavazat
+stimmen:igaz, stimmel; szavaz
+völlig:teljesen
+außer:kivéve
+gern:szívesen
+die Kirche:templom, egyház
+der März:március
+vorbei:elmúlt, vége
+die Zahl:szám|zahlen
+zahlen:fizet|zahlt,zahle,zahlte
+ebenso:ugyanúgy
+kaufen:vásárol|kauft,kaufe,kaufte
+lernen:tanul|lernt,lerne,lernte
+die Partei:párt
+wobei:miközben, aminél
+der Zweite:második|zweite,zweiten,zweiter,zweites
+der Moment:pillanat
+spielen:játszik
+der August:augusztus
+sowohl:mind (... mind)
+der Freund:barát
+der Raum:tér; helyiség|räume,räumen,raumes
+das System:rendszer
+der Juli:július
+der Juni:június
+setzen:tesz, ültet|setzt,setze,setzte
+der Rahmen:keret
+rechts:jobbra, jobb oldalon
+hoffen:remél|hofft,hoffe,hoffte
+der Sommer:nyár
+die Stunde:óra (60 perc)
+zehn:tíz
+kennen:ismer|kennt,kenne,kennst,kannte,kannten
+sorgen:gondoskodik|sorgt,sorge
+das Band:szalag|bänder
+die Band:zenekar|bands
+der Band:kötet|bände
+binden:köt|bindet,band
+die Chance:esély
+der Fehler:hiba
+hinaus:ki, kifelé
+selber:saját maga
+drauf:rajta, rá
+das Gefühl:érzés
+das Medium:médium
+die Medien:média
+die Saison:szezon
+ziehen:húz; költözik|zieht,ziehe,ziehst,zog,zogen
+die Bahn:vasút; pálya|bahnen
+toll:remek, klassz|tolle,tollen,toller,tolles
+tragen:visz, hord|trägt,tragt,trug,trugen,trägst
+das Herz:szív|herzen
+der Januar:január
+die Nähe:közelség
+nutzen:használ|nutzt,nutze,nutzte
+der Sinn:értelem; érzék|sinne,sinnen,sinnes
+die Sucht:függőség
+vorher:előtte, korábban
+bereit:kész
+falsch:rossz, téves
+fertig:kész, befejezett
+das Foto:fénykép|fotos
+häufig:gyakori, gyakran
+die Kultur:kultúra
+die Lösung:megoldás
+die Luft:levegő|lüfte
+heraus:ki, kifelé
+die Kritik:kritika
+mancher:némely|manche,manchen,manches
+passen:illik, jó rá|passt,passte
+die Region:régió
+warten:vár|warte,wartet
+die Rede:beszéd
+der Verein:egyesület
+der Beginn:kezdet
+grün:zöld|grüne,grünen,grüner,grünes
+weder:sem (weder ... noch)
+acht:nyolc|achte,achten,achter
+die Hälfte:fél, valaminek a fele
+reichen:elég; nyújt
+selten:ritka, ritkán
+sieben:hét (7)
+sowas:ilyesmi
+der Text:szöveg|texte,texten
+die Ahnung:sejtelem, fogalom
+der Bürger:polgár
+die Eins:egyes
+der Grad:fok|grade,grades
+okay:rendben
+zuerst:először
+fehlen:hiányzik|fehlt,fehle,fehlte
+soweit:eddig, amennyire
+bieten:kínál, nyújt|biete,bietet,bot,boten,böte
+dran:rajta, soron
+die Falle:csapda
+schauen:néz|schau,schaut,schaue
+wählen:választ|wählt,wähle,wählte
+erneut:ismét
+die Gefahr:veszély
+die Schuld:bűn, hibásság; adósság
+ändern:megváltoztat
+klingen:hangzik
+teilen:oszt, megoszt|teilt,teile,teilte
+der Chef:főnök|chefs
+der Dollar:dollár
+freuen:örül (sich freuen)|freut,freue,freute
+früh:korán, korai|frühe,frühen,früher
+das Gesetz:törvény
+nahe:közel, közeli|nahen,naher,nahes,näher
+nennen:nevez|nennt,nenne,nannte
+die Erde:föld
+die Gewalt:erőszak; hatalom
+das Gold:arany|golde
+die Nummer:szám, sorszám
+der Sitz:ülés; székhely|sitze,sitzen
+sitzen:ül|sitzt,sitze,sass,sassen
+der Besuch:látogatás
+hart:kemény|harte,harten,harter,hartes,härter
+der Link:hivatkozás
+die Post:posta
+der Rest:maradék|reste,resten
+die Ruhe:nyugalom, csend
+das Werk:mű; gyár|werke,werken
+der Dritte:harmadik|dritte
+meinen:gondol, vél|meint,meine,meinte
+der Montag:hétfő
+der Plan:terv|pläne,plänen
+planen:tervez|plant,plane,plante
+treffen:találkozik; eltalál|trifft,trefft,treffe,traf,trafen
+daraus:abból
+tun:tesz, csinál|getan,taten
+der Hund:kutya|hunde,hunden
+linker:bal, bal oldali|linke,linken,linkes
+die Anzahl:mennyiség, szám
+die Größe:nagyság, méret
+groß:nagy|grosse,grosser,grossen
+die Lust:kedv, vágy
+sobald:amint
+das Tier:állat|tiere,tieren
+das Volk:nép|völker,volkes
+die Grenze:határ
+lustig:vidám, vicces
+das Mittel:eszköz; szer
+der Schutz:védelem
+der Winter:tél
+das Leid:szenvedés|leide
+die Quelle:forrás
+die Studie:tanulmány
+der Urlaub:szabadság, nyaralás
+der Club:klub|clubs
+fühlen:érez|fühlt,fühle,fühlte
+fürs:-ért (für das)
+das Gebiet:terület
+der Himmel:ég, menny
+die Jugend:ifjúság
+tief:mély|tiefe,tiefen,tiefer,tiefes
+der Fuß:láb, lábfej|füsse,füssen
+der Wald:erdő|wälder,waldes
+wahr:igaz|wahre,wahren,wahrer,wahres
+die Aktion:akció
+der Anteil:rész, részesedés
+cool:laza, menő|coole,coolen
+froh:vidám, örül|frohe,froher,frohen
+die Haut:bőr|häute
+hinten:hátul
+der Inhalt:tartalom
+die Minute:perc
+wirken:hat; tűnik|wirkt,wirke,wirkte
+die Dame:hölgy|damen
+fort:el, tovább
+rennen:rohan|rennt,renne,rannte
+schade:kár, sajnálatos
+das Netz:háló, hálózat|netze,netzen
+normal:normális
+dienen:szolgál|dient,diene,diente
+der Dienst:szolgálat
+dumm:buta|dumme,dummen,dummer,dummes
+feiern:ünnepel
+lachen:nevet|lacht,lache,lachte
+die Praxis:gyakorlat; rendelő
+das Wetter:időjárás
+zählen:számol|zählt,zähle,zählte
+extrem:szélsőséges
+längst:rég(óta)
+der Mund:száj|münder
+der Verlag:kiadó
+das Dorf:falu|dörfer,dorfes
+hängen:lóg; akaszt|hängt,hänge,hing,hingen
+der Herbst:ősz (évszak)
+plus:plusz
+die Spitze:csúcs, hegy
+der Test:teszt|tests
+testen:tesztel|testet
+die Tour:túra|touren
+der Wunsch:kívánság
+außen:kívül
+das Blut:vér|blute
+bluten:vérzik|blutet
+das Büro:iroda|büros
+der Garten:kert
+der Gast:vendég|gäste,gästen
+der Gegner:ellenfél
+die Heimat:haza, szülőföld
+die Liga:liga|ligen
+der Westen:nyugat
+wohnen:lakik|wohnt,wohne,wohnte
+der Bezug:vonatkozás; huzat
+das Finale:döntő
+der Kaiser:császár
+das Meer:tenger|meere,meeres
+neun:kilenc|neunt,neunte
+der Park:park|parks
+parken:parkol|parkt,parke,parkte
+die Anlage:berendezés, telep; melléklet
+arm:szegény|arme,armen,armer,armes
+der Arm:kar|arme,armen
+die Art:mód; faj|arten
+das Baby:kisbaba|babys
+der Jude:zsidó|juden
+der Kauf:vétel
+das Modell:modell
+das Museum:múzeum
+rot:piros|rote,roten,roter,rotes,rotem
+das Urteil:ítélet
+nett:kedves|nette,netten,netter,nettes
+treten:lép; rúg|tretet,trete,trat,traten
+der Unfall:baleset
+geil:kéjes; állati jó
+der Lauf:futás; menet|läufe
+dauern:tart (időben)
+der Fahrer:sofőr
+leiden:szenved|leidet,litt,litten
+die Mama:mama|mamas
+die Presse:sajtó; prés
+pressen:présel|presst
+reisen:utazik|reist
+das Wunder:csoda
+der Bedarf:szükséglet, igény
+die Mail:e-mail|mails,mailen
+melden:jelent, bejelent|meldet
+halb:fél|halbe,halben,halber,halbes
+sterben:meghal|stirb,stirbt,starb,starben
+stecken:dug; el van akadva|steckt
+der Bund:szövetség|bünde
+der Handel:kereskedelem
+der Kurs:tanfolyam; árfolyam|kurse,kursen
+der Norden:észak
+sparen:takarít meg|spart,spare,sparte
+steigen:emelkedik, felszáll|steigt,stieg,stiegen
+der Ball:labda; bál|bälle,ballen
+die Breite:szélesség
+die Gegend:környék
+das Holz:fa (anyag)|hölzer,holzes
+das Risiko:kockázat
+runter:lefelé
+sodass:úgyhogy
+der Stil:stílus|stile
+das Feld:mező; pálya|felder,feldes
+der Gewinn:nyereség
+das Kino:mozi|kinos
+öffnen:kinyit|öffne
+die Umwelt:környezet
+der Antrag:kérelem
+der Berg:hegy|berge,bergen
+das Haar:haj|haare,haaren
+die Brücke:híd
+ergeben:eredményez
+das Glas:üveg; pohár|gläser,glases
+real:valós|reale
+der Streit:vita, veszekedés
+der Umgang:bánásmód
+werfen:dob|wirft,werft,werfe,warf,warfen
+der Gang:folyosó; menet, járás|gänge,gängen
+der Hang:lejtő; hajlam|hänge
+leer:üres|leere,leeren,leerer,leeres
+retten:megment|rettet,rette
+der Termin:időpont
+der Tipp:tipp|tipps
+der Witz:vicc|witze,witzen
+der Zugang:hozzáférés, bejárat
+erhöhen:megemel
+gemäß:vminek megfelelően
+nachts:éjjel
+der Nazi:náci|nazis
+der Nutzer:felhasználó
+das Papier:papír
+der Posten:állás; tétel
+der Aufbau:felépítés
+frisch:friss
+hervor:elő
+lohnen:megéri|lohnt
+nahezu:csaknem
+der Anlass:alkalom, ok
+jemals:valaha
+kaputt:elromlott
+das Niveau:színvonal
+tot:halott|tote,toten,toter,totes
+die Fläche:felület
+gesund:egészséges
+kalt:hideg|kalte,kalten,kalter,kaltes,kälter
+die Null:nulla|nullen
+singen:énekel|singt,singe,sang,sangen
+der Beweis:bizonyíték
+lieben:szeret|liebt,liebe,liebte
+die Mühe:fáradság|mühen
+der Nord:észak
+privat:magán
+der Ring:gyűrű|ringe
+der Besitz:tulajdon, birtok
+die Flucht:menekülés
+die Formel:képlet
+hassen:gyűlöl|hasst,hasse
+bewegen:mozgat
+drehen:forgat|dreht,drehte
+die Ehre:becsület
+das Ei:tojás|eier,eiern
+gratis:ingyen
+kriegen:kap|kriegt
+der Mord:gyilkosság|morde
+die Spur:nyom|spuren
+der Wähler:választó
+witzig:vicces
+worauf:min, mire
+ewig:örök|ewige,ewigen
+kochen:főz|kocht,koche,kochte
+schlafen:alszik
+der Schlaf:alvás
+der Status:állapot
+die Tasche:táska; zseb
+bitten:kér|bittet,bat,baten
+der Mist:trágya; vacak
+die Strafe:büntetés
+tippen:gépel; tippel|tippt
+warm:meleg|warme,warmen,warmer,warmes
+der Alltag:hétköznap
+die Gabe:adomány; tehetség
+die Geburt:születés
+hierzu:ehhez
+der Kern:mag|kerne
+müde:fáradt|müden,müder
+der Nerv:ideg|nerven
+nerven:idegesít|nervt
+rollen:gurul|rollt
+wild:vad|wilde,wilden,wilder,wildes
+der Blog:blog|blogs
+das Maß:mérték|masse,massen
+die Pflege:ápolás
+das Profil:profil
+der Sender:adó (rádió, tévé)
+der Sieger:győztes
+sofern:amennyiben
+der Stress:stressz
+das Umfeld:környezet
+anhand:vmi alapján
+süß:édes|süsse,süssen,süsser,süsses
+wachsen:nő|wächst,wuchs
+der Bord:fedélzet
+der Brauch:szokás
+brauchen:szüksége van rá
+hinein:be, befelé
+der Job:munka, állás|jobs
+der Ort:hely; község|orte,orten,ortes
+prüfen:vizsgál, ellenőriz|prüft,prüfe
+der Rand:szél, perem|ränder
+das Verbot:tilalom
+blöd:hülye|blöde,blöden,blöder,blödes
+der Bock:bakkecske; kedv|böcke
+der Führer:vezető
+der Hunger:éhség
+der Papa:papa|papas
+sauber:tiszta
+die Tat:tett|taten
+wach:éber|wache,wachen
+der Zufall:véletlen
+der Bezirk:kerület, járás
+drüber:rajta, felette
+die Last:teher|lasten
+locker:laza
+merken:észrevesz|merkt,merke,merkte
+das Studio:stúdió
+umso:annál
+der Betrug:csalás
+das Heim:otthon|heime
+die Klinik:klinika
+die Stärke:erősség; keményítő
+dick:kövér, vastag|dicke,dicken,dicker,dickes
+dunkel:sötét
+fangen:elfog|fängt,fing,fingen
+fett:zsíros, kövér|fette,fetten,fetter
+das Gehirn:agy
+das Loch:lyuk|löcher,loche
+nieder:le, alacsony
+scharf:éles; csípős
+der Schlag:ütés
+wozu:mire, minek
+der Zucker:cukor
+das Archiv:archívum
+der Effekt:hatás
+fassen:megfog|fasst,fasse
+greifen:megragad|greif,griff
+der Kerl:fickó|kerle
+der Schuss:lövés
+der Ansatz:hozzáállás; kezdemény
+der Ausbau:bővítés
+die Chemie:kémia
+fern:távoli|ferne,fernen
+das Format:formátum
+der Müll:szemét
+übel:rossz, hányingere van
+der Umfang:terjedelem
+der Absatz:bekezdés; sarok (cipőé)
+der Held:hős|helden
+der Sänger:énekes
+tanzen:táncol|tanzt,tanze,tanzte
+der Tod:halál|todes
+der Baum:fa|bäume,bäumen,baumes
+das Bett:ágy|betten
+das Bier:sör|biere
+der Kopf:fej|köpfe
+die Hand:kéz|hände,händen
+das Bein:láb|beine,beinen
+der Wind:szél|winde,winden
+das Buch:könyv|buche,bücher
+die Nase:orr|nasen
+der Zug:vonat; vonás|züge,zügen,zuges
+der Bus:busz|busse,bussen
+die Tür:ajtó|türen
+das Tor:kapu; gól|tore,toren
+das Rad:kerék; bicikli|räder
+das Bad:fürdő(szoba)|bäder
+das Ohr:fül|ohren
+der Zahn:fog|zähne
+der Hof:udvar|höfe
+der Turm:torony|türme
+der Topf:fazék|töpfe
+der Wein:bor|weine,weinen
+weinen:sír|weint,weine,weinte
+die Kuh:tehén|kühe,kühen
+der Bär:medve|bären
+der Hase:nyúl|hasen
+die Maus:egér|mäuse
+der Hut:kalap|hüte
+der Mut:bátorság
+die Wut:düh
+der See:tó|seen
+essen:eszik|esst,isst,ass,assen,iss
+trinken:iszik|trank
+lesen:olvas|liest,lest,lese,las,lasen,lies
+sehen:lát|sieht,seht,sehe,siehe,siehst,sah,sahen,sähe
+gehen:megy|geht,gehe,gehst,ging,gingen,ginge
+geben:ad|gibt,gebt,gebe,gab,gaben,gibst,gäbe
+sagen:mond|sagt,sage,sagte,sagst
+leben:él|lebt,lebe,lebte,lebst
+mögen:kedvel|magst,mögt,möge,mochte,möchte
+lösen:megold|löst,löse,löste
+legen:tesz, fektet|legt,lege,legte
+hören:hall|hört,höre,hörte,hörst
+heben:emel|hebt,hebe,hob,hoben
+lügen:hazudik|lügt,lüge,log,logen
+rufen:hív, kiált|ruft,rufe,rief,riefen
+holen:hoz|holt,hole,holte
+bauen:épít|baut,baue,baute
+raten:tanácsol; találgat|rätst,riet,rate
+töten:megöl|tötet,töte
+schreiben:ír
+schön:szép|schöne
+nähen:varr|näht,nähe,nähte
+fliegen:repül|flieg,fliege,fliegt,flog,flogen
+sprechen:beszél|sprich,sprach
+die Lehre:tan|lehren
+rauchen:dohányzik|raucht
+öfter:gyakrabban
+wen:kit
+wem:kinek
+wessen:kié
+niemand:senki
+immer:mindig
+der Kuss:csók|küsse,küssen
+küssen:csókol|küsst
+der Fluss:folyó|flüsse
+stehlen:lop|stahl
+schlau:okos
+klug:okos|kluge,kluger,klugen
+faul:lusta; rohadt|faule,fauler,faulen
+billig:olcsó
+nass:nedves|nasse,nassen,nasser
+hübsch:csinos
+stolz:büszke
+schlecht:rossz
+schnell:gyors
+langsam:lassú
+sauer:savanyú; mérges|saure,sauren
+bunt:tarka|bunte,bunten,bunter,buntes
+blau:kék|blaue,blauen,blauer,blaues
+grau:szürke|graue,grauen,grauer
+gelb:sárga|gelbe,gelben,gelber
+weiß:fehér|weisse
+breit:széles|breite
+hell:világos|helle,hellen,heller,helles
+elf:tizenegy|elfte
+jeder:mindenki, minden egyes|jeden,jedes,jedem
+jener:az, amaz|jenen,jenem,jenes,jene
+ihnen:nekik; Önnek
+denen:akiknek, azoknak
+deren:akiknek a ...-ja
+derer:azoknak a ...
+der Typ:típus; fickó|typen
+der Song:dal|songs
+drohen:fenyeget|droht
+böse:gonosz; mérges|bösen,böser,böses
+der Star:sztár; seregély|stars
+der Satz:mondat|sätze
+eng:szűk|engen,enger,enges,enge
+der Sohn:fia valakinek|söhne
+die Akte:akta|akten
+ergeben:eredményez|ergab
+warnen:figyelmeztet|warnt
+kehren:söpör; megfordul|kehrt
+rüber:át, túlra
+obere:felső|obere
+der Penis:hímvessző
+die Ecke:sarok, szöglet|ecken
+sinken:süllyed|sinkt
+das Gut:birtok; áru|güter
+der Erbe:örökös|erben
+die Rasse:fajta, faj
+smart:okos
+lehnen:támaszkodik|lehnt
+gucken:néz|guckt
+decken:takar, fed; megterít|deckt
+das Email:zománc
+meins:enyém
+rücken:húzódik, tolódik|rückt
+packen:csomagol; megragad|packt
+die Wunde:seb
+der Lohn:bér|löhne
+trauen:bízik; összead (párt)|traut
+nützen:hasznos|nützt
+das Boot:csónak|boote
+der Wolf:farkas|wölfe
+messen:mér|misst
+schaffen:elér, alkot|schuf
+die Uhr:óra (szerkezet)|uhren
+das Amt:hivatal|amtes,ämter
+spüren:érez|spürt
+üben:gyakorol|geübt
+wiegen:nyom (súlyra), megmér|wiegt
+der Laie:laikus|laien
+dünn:vékony, sovány|dünne,dünnen
+heuer:idén (osztrák)
+die Hast:sietség
+füllen:megtölt|füllt
+die Zone:övezet|zonen
+grob:durva, goromba|grobe,grober,groben
+der Wächter:őr
+jeher:régtől fogva (seit jeher)
+wehren:védekezik (sich wehren)|wehrt
+lehren:tanít|lehrt
+wecken:ébreszt|weckt
+werben:reklámoz, toboroz|wirbt
+der Dieb:tolvaj|diebe
+zielen:céloz|zielt
+drücken:nyom|drück,drückt
+rühren:kever; megérint|rührt
+edel:nemes|edlen,edler
+der Aal:angolna|aalen
+beraten:tanácsot ad|berät
+bergen:kiment; rejt|birgt
+die Hexe:boszorkány|hexen
+lenken:kormányoz|lenkt
+senken:csökkent|senkt
+der Shop:bolt|shops
+erheben:felemel|erhob
+klagen:panaszkodik; perel|klagt
+die Nuss:dió, mogyoró|nüsse
+der Fund:lelet|funde
+jucken:viszket|juckt
+das Moor:láp|moore
+schieben:tol|schob
+zeugen:tanúskodik; nemz|zeugt
+die Herde:nyáj, csorda
+neigen:hajol; hajlamos|neigt
+blühen:virágzik|blüht
+taugen:használ, jó vmire|taugt
+die Weste:mellény
+klären:tisztáz|klärt
+die Wehe:szülési fájdalom|wehen
+der Clip:klip|clips
+die Kita:óvoda, bölcsőde|kitas
+mies:vacak|miese
+blass:sápadt
+begeben:odamegy (sich begeben)|begab
+das Knie:térd|knien
+der Riss:repedés|risse
+siegen:győz|siegt
+der Sack:zsák|säcke
+blasen:fúj|bläst
+der Russe:orosz ember|russe
+der Akku:akkumulátor|akkus
+kleben:ragaszt, ragad|klebt
+kühn:merész|kühne
+das Rohr:cső|rohre
+zart:gyengéd, finom|zarte
+akut:heveny, sürgető|akute
+der Bube:fiú; bubi (kártya)|buben
+der Pelz:szőrme
+das Heft:füzet|hefte
+loben:dicsér|lobte
+zutun:hozzátesz
+das Fach:tantárgy; rekesz|fache
+der Funke:szikra
+das Kraut:gyógynövény; káposzta
+die Mine:akna; bánya; tollbetét|minen
+der Däne:dán ember|dänen
+prägen:formál, jellemez|prägt
+senden:küld|sende
+klauen:lop|klaut
+das Zelt:sátor|zelte
+der Mond:hold|monde
+winken:integet|winkt
+der Brite:brit ember
+die Tüte:zacskó|tüten
+der Eifer:buzgalom
+wagen:merészel|wagte,wagt
+bange:aggódó
+der Keim:csíra|keime
+der Pulli:pulóver
+die Stute:kanca
+ticken:ketyeg|tickt
+die Dürre:aszály
+heil:ép, sértetlen|heile
+der Kegel:kúp; tekebábu
+kippen:billen, borul|kippt
+heilen:gyógyít, gyógyul|heilt
+reizen:ingerel; vonz|reizt
+brav:jól nevelt|brave
+der Tanz:tánc|tänze
+der Zuzug:beköltözés
+die Ader:ér, véredény|adern
+gönnen:nem irigyel tőle|gönnt,gönne
+lauern:leselkedik|lauer
+pur:tiszta, színtiszta|purer
+saugen:szív; porszívóz|saugt
+die Elfe:tündér|elfen
+die Fuge:rés; fúga|fugen
+färben:fest, színez|färbt
+beugen:hajlít|beugt
+derb:durva, vaskos|derbe
+löschen:töröl; elolt|lösch
+naiv:naiv|naive
+die Vene:véna|venen
+zivil:polgári, civil
+die Ikone:ikon
+der Reiz:inger; báj|reize
+der Bogen:ív; íj|bögen
+der Chor:kórus|chöre
+die Gans:liba|gänse
+lecken:nyal; szivárog|leckt
+die Bank:pad; bank|bänke
+graben:ás|grabe
+mahnen:figyelmeztet|mahnt
+die Rast:pihenő|raste
+satt:jóllakott|satte
+die Schar:sereg, csoport|schar
+das Seil:kötél|seile
+bar:készpénzben|bares
+fix:gyors; rögzített|fixen
+die Hecke:sövény
+der Zaun:kerítés|zäune
+der Köder:csali
+los:rajta!; indul|losen
+der Schein:bankjegy; fény, látszat
+flach:lapos, sík|flache,flachen,flacher
+sehnen:vágyódik (sich sehnen)|sehnt
+stechen:szúr|stach,stich
+das Ufer:part|ufern
+waschen:mos|wasch
+das Atom:atom|atome
+doof:hülye|doofe
+putzen:takarít, tisztít|putzt
+der Stau:közlekedési dugó|staus
+der Zoll:vám|zölle
+hetzen:hajszol; uszít|hetzt
+der Imker:méhész
+der Rabe:holló|raben
+das Tal:völgy|täler
+nicken:bólint|nickt
+der Rang:rang|ränge
+biegen:hajlít; kanyarodik|biegt
+der Zar:cár|zaren
+zucken:rándul, megvonja|zuckt
+mild:enyhe|milde,milden,milder
+schlimm:rossz, súlyos
+der Dachs:borz
+der Drucker:nyomtató
+der Käufer:vevő
+der Musiker:zenész
+der Meister:mester; bajnok
+der Mörder:gyilkos
+der Besucher:látogató
+der Besitzer:tulajdonos
+der Arbeiter:munkás
+der Drache:sárkány|drachen
+der Treffer:találat, gól
+der Fischer:halász
+der Kasten:láda, doboz
+die Kanone:ágyú
+die Marke:márka; jegy, bélyeg|marken
+die Truppe:csapat|truppen
+der Rachen:garat, torok
+fasten:böjtöl
+der Krieger:harcos
+der Müller:molnár
+der Gewinner:nyertes
+der Schlager:sláger
+die Sekte:szekta
+steif:merev|steife,steifen
+weich:puha|weiche,weichen,weicher
+still:csendes|stille,stillen,stiller
+krank:beteg|kranke,kranken,kranker
+der Stoß:lökés|stösse,stössen
+das Pferd:ló|pferde

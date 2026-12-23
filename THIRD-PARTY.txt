@@ -119,3 +119,11 @@ IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
 CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+==========
+German word list: german-wordlist (src/de/allowed.txt, src/de/weave-words.txt)
+
+By Markus Enzenberger, https://github.com/enz/german-wordlist, revision 1071d87.
+Dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+Changes: shortened to the words these games can use, lower case, ß written as ss.

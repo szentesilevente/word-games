@@ -1,10 +1,12 @@
 // Builds src/weave.json from src/weave.txt: picks theme words that fill 48 letters, lays them out on a
 // 6x8 board and lists every other word that can be traced. Usage: node make_weave.js path/to/index.json
 // (index.json = the npm package an-array-of-english-words)
-const fs=require('fs'),path=require('path'),SRC=path.join(__dirname,'..','src'),W=6,H=8,N=48;
+// German: node make_weave.js path/to/german-wordlist/words de
+const fs=require('fs'),path=require('path'),LANG=process.argv[3]||'',SRC=path.join(__dirname,'..','src',LANG),W=6,H=8,N=48;
 let seed=7;const rnd=()=>{seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const words=JSON.parse(fs.readFileSync(process.argv[2])).filter(w=>/^[a-z]{4,12}$/.test(w)),known=new Set(words);
+const bare=w=>w.replace(/^(der|die|das) /,'').replace(/ß/g,'ss').toLowerCase(),raw=fs.readFileSync(process.argv[2],'utf8');
+const words=[...new Set(LANG?raw.trim().split('\n').map(bare):JSON.parse(raw))].filter(w=>/^[a-zäöü]{4,12}$/.test(w)),known=new Set(words);
 const NB=[...Array(N).keys()].map(c=>{const x=c%W,y=c/W|0,o=[];for(let j=-1;j<2;j++)for(let i=-1;i<2;i++)if((i||j)&&x+i>=0&&x+i<W&&y+j>=0&&y+j<H)o.push(c+i+j*W);return o});
 // Trie of all words
 const root={};for(const w of words){let n=root;for(const c of w)n=n[c]||(n[c]={});n.$=w}
@@ -37,7 +39,7 @@ function layout(span,list){
 function choose(span,pool){for(let t=0;t<4000;t++){let left=N-span.length;const out=[];for(const w of shuffle(pool)){if(w.length<=left){out.push(w);left-=w.length}if(!left)break}if(!left&&out.length>=5&&out.length<=8)return out}return null}
 function make(line,index){
   seed=1000+index*7919;
-  const[clue,s,list]=line.split('|'),mean=Object.fromEntries((s+';'+list).split(';').map(x=>x.split('='))),pool=list.split(';').map(x=>x.split('=')[0]).filter(w=>w.length>3),span=s.split('=')[0];
+  const[clue,s,list]=line.split('|'),mean=Object.fromEntries((s+';'+list).split(';').map(x=>x.split('=')).map(([w,m])=>[bare(w),m])),pool=list.split(';').map(x=>bare(x.split('=')[0])).filter(w=>w.length>3),span=bare(s.split('=')[0]);
   for(const w of pool)if(!known.has(w))console.log('unknown word',w);
   // Keep the layout where the fewest theme words can also be traced over other, equal letters.
   // The game accepts such a trace and marks the right cells.
