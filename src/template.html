@@ -103,6 +103,9 @@ input[type=checkbox]:checked{background:var(--hit)}input[type=checkbox]:checked:
 #list b,.words b{text-transform:capitalize}
 @media(max-height:590px){.key{height:38px}footer{padding-top:8px}#kb{gap:5px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.btn{display:block;width:100%;background:var(--ink);color:var(--bg);margin:8px 0}.btn.go{background:var(--hit);color:var(--hitink)}
+label[for=bk-code]{display:block;margin-top:16px;font-weight:600}
+textarea{display:block;width:100%;margin-top:6px;padding:10px;font:16px/1.35 ui-monospace,monospace;background:var(--tile);color:var(--ink);border:2px solid var(--line);border-radius:10px;resize:vertical;overflow-wrap:anywhere}
 /*WEAVECSS*/
 </style>
 </head>
@@ -154,6 +157,14 @@ input[type=checkbox]:checked{background:var(--hit)}input[type=checkbox]:checked:
 <label class="set" for="s-hard"><span>Hard mode<small>Revealed hints must be used in later guesses</small></span><input type="checkbox" id="s-hard"></label>
 <label class="set" for="s-contrast"><span>High contrast<small>Orange and blue in place of green and yellow</small></span><input type="checkbox" id="s-contrast"></label>
 <p class="note" id="offline"></p>
+<h3>Move your progress</h3>
+<p>Your games, statistics and word list are kept only on this device. To move them, copy a backup code here and paste it on the other device.</p>
+<button id="bk-copy" class="btn">Copy backup code</button>
+<label for="bk-code">Restore from a code</label>
+<textarea id="bk-code" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="WG1…"></textarea>
+<button id="bk-check" class="btn">Check code</button>
+<p id="bk-msg" role="status"></p>
+<button id="bk-ok" class="btn go" hidden>Replace progress on this device</button>
 <h3>About</h3>
 <p>Dictionary entries come from the English-Hungarian dictionary by Attila Vonyó and László Németh, version 1.0.0, 2003, as <a href="https://github.com/bAndie91/dict-vonyo-nemeth-qed">packaged by bAndie91</a>. It was shortened to the words that can occur in these games and their base forms and cleaned of repeats in December 2026.</p>
 <p>Short meanings of common words and theme words were written for these games with AI help. Those of rare words are the first senses in the dictionary.</p>
@@ -342,7 +353,7 @@ for(const d of document.querySelectorAll('dialog')){
 }
 const open=(id,f)=>()=>{f?.();$(id).showModal()};
 $('b-help').onclick=()=>$(S.game==='weave'?'d-help-w':'d-help').showModal();$('swap').onclick=()=>setGame(S.game==='weave'?'five':'weave');$('b-stats').onclick=open('d-stats',drawStats);$('b-list').onclick=open('d-list',drawList);
-$('b-set').onclick=open('d-set',()=>{$('s-hard').checked=S.hard;$('s-contrast').checked=S.contrast});
+$('b-set').onclick=open('d-set',()=>{$('s-hard').checked=S.hard;$('s-contrast').checked=S.contrast;resetBackup()});
 $('s-contrast').onchange=e=>{S.contrast=e.target.checked;save();paint()};
 $('s-hard').onchange=e=>{
   const on=e.target.checked;S.hard=on;let later=false;
@@ -372,6 +383,7 @@ if('serviceWorker'in navigator&&window===top&&/^https?:$/.test(location.protocol
   navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{$('offline').textContent='Ready for offline play.'}).catch(()=>{});
 }
 /*WEAVEJS*/
+/*BACKUPJS*/
 ensure();wEnsure();save();paint();
 if(S.game==='five'&&!S.words.length&&!G().rows.length&&!G().cur)toast('Guess the five-letter word in six tries',3500);
 }

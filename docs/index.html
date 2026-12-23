@@ -104,6 +104,9 @@ input[type=checkbox]:checked{background:var(--hit)}input[type=checkbox]:checked:
 #list b,.words b{text-transform:capitalize}
 @media(max-height:590px){.key{height:38px}footer{padding-top:8px}#kb{gap:5px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.btn{display:block;width:100%;background:var(--ink);color:var(--bg);margin:8px 0}.btn.go{background:var(--hit);color:var(--hitink)}
+label[for=bk-code]{display:block;margin-top:16px;font-weight:600}
+textarea{display:block;width:100%;margin-top:6px;padding:10px;font:16px/1.35 ui-monospace,monospace;background:var(--tile);color:var(--ink);border:2px solid var(--line);border-radius:10px;resize:vertical;overflow-wrap:anywhere}
 /* Word Weave */
 .wv{--word:#1f5fa8;--wordink:#fff}
 body:not(.wv) .w,body.wv .f{display:none!important}
@@ -178,6 +181,14 @@ body:not(.wv) .w,body.wv .f{display:none!important}
 <label class="set" for="s-hard"><span>Hard mode<small>Revealed hints must be used in later guesses</small></span><input type="checkbox" id="s-hard"></label>
 <label class="set" for="s-contrast"><span>High contrast<small>Orange and blue in place of green and yellow</small></span><input type="checkbox" id="s-contrast"></label>
 <p class="note" id="offline"></p>
+<h3>Move your progress</h3>
+<p>Your games, statistics and word list are kept only on this device. To move them, copy a backup code here and paste it on the other device.</p>
+<button id="bk-copy" class="btn">Copy backup code</button>
+<label for="bk-code">Restore from a code</label>
+<textarea id="bk-code" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="WG1…"></textarea>
+<button id="bk-check" class="btn">Check code</button>
+<p id="bk-msg" role="status"></p>
+<button id="bk-ok" class="btn go" hidden>Replace progress on this device</button>
 <h3>About</h3>
 <p>Dictionary entries come from the English-Hungarian dictionary by Attila Vonyó and László Németh, version 1.0.0, 2003, as <a href="https://github.com/bAndie91/dict-vonyo-nemeth-qed">packaged by bAndie91</a>. It was shortened to the words that can occur in these games and their base forms and cleaned of repeats in December 2026.</p>
 <p>Short meanings of common words and theme words were written for these games with AI help. Those of rare words are the first senses in the dictionary.</p>
@@ -14851,7 +14862,7 @@ for(const d of document.querySelectorAll('dialog')){
 }
 const open=(id,f)=>()=>{f?.();$(id).showModal()};
 $('b-help').onclick=()=>$(S.game==='weave'?'d-help-w':'d-help').showModal();$('swap').onclick=()=>setGame(S.game==='weave'?'five':'weave');$('b-stats').onclick=open('d-stats',drawStats);$('b-list').onclick=open('d-list',drawList);
-$('b-set').onclick=open('d-set',()=>{$('s-hard').checked=S.hard;$('s-contrast').checked=S.contrast});
+$('b-set').onclick=open('d-set',()=>{$('s-hard').checked=S.hard;$('s-contrast').checked=S.contrast;resetBackup()});
 $('s-contrast').onchange=e=>{S.contrast=e.target.checked;save();paint()};
 $('s-hard').onchange=e=>{
   const on=e.target.checked;S.hard=on;let later=false;
@@ -15000,6 +15011,54 @@ $('w-hint').onclick=wHint;$('w-count').onclick=wWords;
 $('w-share').onclick=async()=>{const g=wG(),span=wP().words[0][0],m=g.log.map(x=>x==='?'?'💡':x===span?'🟡':'🔵');let t='';for(let i=0;i<m.length;i+=4)t+='\n'+m.slice(i,i+4).join('');
   wSay(await copy(`Word Weave ${g.no?'No. '+g.no:'practice'}\n“${g.clue}”${t}`)?'Result copied':'Copying is blocked here')};
 $('w-next').onclick=()=>{if(S.w.free.done)S.w.free=wNew(0,wPick([S.w.free.i]));setMode('free')};
+
+/* ---- Backup: move progress to another device with a text code, no server ---- */
+const num=(v,max=1e6)=>Number.isFinite(+v)?Math.min(max,Math.max(0,Math.floor(+v))):0;
+const wordsOnly=(a,re=/^[a-z]{2,14}$/)=>Array.isArray(a)?a.filter(w=>typeof w==='string'&&re.test(w)):[];
+function makeCode(){
+  const bytes=new TextEncoder().encode(JSON.stringify({day:today(),s:S}));let b='';bytes.forEach(x=>b+=String.fromCharCode(x));
+  b=btoa(b).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+  return`WG1.${checksum(b)}.${b}`;
+}
+function checksum(t){let h=0;for(const c of t)h=Math.imul(h,31)+c.charCodeAt(0)|0;return(h>>>0).toString(36)}
+// Reads a code and rebuilds the state field by field, so a damaged or edited code can't put anything odd into the page.
+function readCode(text){
+  const m=String(text).replace(/\s+/g,'').match(/WG1\.([a-z0-9]+)\.([\w-]+)/);
+  if(!m||checksum(m[2])!==m[1])return null;
+  try{
+    const raw=atob(m[2].replace(/-/g,'+').replace(/_/g,'/')),d=JSON.parse(new TextDecoder().decode(Uint8Array.from(raw,c=>c.charCodeAt(0)))),s=d.s,t=s.stats||{},w=s.w||{},wt=w.stats||{};
+    const five=g=>g&&MEAN.has(g.answer)?{answer:g.answer,no:num(g.no),rows:wordsOnly(g.rows,/^[a-z]{5}$/).slice(0,6),cur:/^[a-z]{0,5}$/.test(g.cur)?g.cur:'',done:!!g.done,won:!!g.won,hard:!!g.hard}:null;
+    const weave=g=>{
+      const p=g&&PUZ[g.i];if(!p||p.clue!==g.clue)return null;const h=g.hint&&p.words.find(x=>x[0]===g.hint.w);
+      return{no:num(g.no),i:num(g.i),clue:p.clue,log:(Array.isArray(g.log)?g.log:[]).filter(x=>x==='?'||p.words.some(y=>y[0]===x)),bonus:wordsOnly(g.bonus),credit:num(g.credit,3),hint:h?{w:h[0],order:!!g.hint.order}:null,last:wordsOnly([g.last])[0]||'',done:!!g.done}};
+    const mode=x=>x==='free'?'free':'daily';
+    return{day:num(d.day),state:{game:s.game==='weave'?'weave':'five',mode:mode(s.mode),hard:!!s.hard,contrast:!!s.contrast,daily:five(s.daily),free:five(s.free),words:[...new Set(wordsOnly(s.words))].filter(x=>DICT.has(x)),
+      stats:{played:num(t.played),won:num(t.won),streak:num(t.streak),max:num(t.max),lastWin:num(t.lastWin),dist:[0,1,2,3,4,5].map(i=>num(t.dist?.[i]))},
+      w:{mode:mode(w.mode),daily:weave(w.daily),free:weave(w.free),stats:{played:num(wt.played),streak:num(wt.streak),max:num(wt.max),last:num(wt.last),hints:num(wt.hints),clean:num(wt.clean)}}}};
+  }catch{return null}
+}
+let pending=null;
+const say=m=>{$('bk-msg').textContent=m};
+function resetBackup(){pending=null;$('bk-code').value='';$('bk-ok').hidden=true;say('')}
+$('bk-copy').onclick=async()=>{
+  const c=makeCode();pending=null;$('bk-ok').hidden=true;
+  if(await copy(c)){$('bk-code').value='';say('Code copied. Send it to your other device and paste it there.')}
+  else{$('bk-code').value=c;$('bk-code').select();say('Copy the code from the box above.')}
+};
+$('bk-code').oninput=()=>{pending=null;$('bk-ok').hidden=true;say('')};
+$('bk-check').onclick=()=>{
+  $('bk-ok').hidden=true;pending=null;
+  if(!$('bk-code').value.trim())return say('Paste a backup code first.');
+  const r=readCode($('bk-code').value);
+  if(!r)return say('This code is not complete or not valid. Copy the whole code and try again.');
+  pending=r.state;const n=x=>x.stats.played+x.w.stats.played,ago=today()-r.day;
+  say(`This backup is from ${ago<=0?'today':ago===1?'yesterday':ago+' days ago'}: ${n(r.state)} daily games, ${r.state.words.length} words. This device has ${n(S)} daily games, ${S.words.length} words, and they will be replaced.`);
+  $('bk-ok').hidden=false;
+};
+$('bk-ok').onclick=()=>{
+  if(!pending||busy)return;S=pending;sel=[];ensure();wEnsure();save();paint();resetBackup();
+  $('s-hard').checked=S.hard;$('s-contrast').checked=S.contrast;say('Progress restored.');
+};
 
 ensure();wEnsure();save();paint();
 if(S.game==='five'&&!S.words.length&&!G().rows.length&&!G().cur)toast('Guess the five-letter word in six tries',3500);

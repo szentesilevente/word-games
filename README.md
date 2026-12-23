@@ -12,6 +12,7 @@ Offline, Wordle-szerű játék angol szavakkal, magyar jelentésekkel és angol�
 - `src/weave.txt` – a Word Weave témái és szavai; a `tools/make_weave.js` készít belőle táblákat (`weave.json`, `weave-words.txt`). Utána a szótárt is újra kell építeni.
 - `src/weave.js`, `src/weave.css` – a Word Weave játék.
 - `python3 tools/pack.py` – a build után elkészíti a forráscsomagot és a zipet.
+- `src/backup.js` – mentés és visszatöltés kóddal, szerver nélkül.
 - `node build.js` – összeállítja a `docs/` mappát és a `five-letters.html` fájlt.
 
 ## Licenc

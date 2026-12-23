@@ -5,6 +5,7 @@ const esc=t=>t.replace(/\\|`|\$\{/g,'\\$&').replace(/<\//g,'<\\/');
 const page=r('template.html').toString()
  .replace('/*WEAVECSS*/',()=>r('weave.css').toString())
  .replace('/*WEAVEJS*/',()=>r('weave.js').toString())
+ .replace('/*BACKUPJS*/',()=>r('backup.js').toString())
  .replace('/*WEAVE*/',()=>esc(JSON.stringify(JSON.parse(r('weave.json')))))
  .replace('/*WEAVEWORDS*/',()=>r('weave-words.txt').toString().trim().replace(/\n/g,' '))
  .replace('/*FONT*/',()=>face('font-latin.woff2','U+0000-00FF,U+2000-206F')+'\n'+face('font-latin-ext.woff2','U+0100-02FF'))
