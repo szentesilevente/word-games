@@ -1,0 +1,23 @@
+/* Word Weave */
+.wv{--word:#1f5fa8;--wordink:#fff}
+body:not(.wv) .w,body.wv .f{display:none!important}
+#w-main{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;width:100%;max-width:620px;margin:0 auto;padding:6px 12px 8px;position:relative}
+#w-clue{margin:0;text-align:center;line-height:1.15;font-size:clamp(19px,5.6vw,26px);font-family:Gabarito,system-ui,sans-serif;font-weight:700}
+#w-now{height:30px;margin:2px 0;font-size:22px;line-height:30px;text-transform:uppercase;letter-spacing:.06em;font-family:Gabarito,system-ui,sans-serif;font-weight:700}
+#w-now.msg{text-transform:none;letter-spacing:0;font-size:17px;color:var(--soft)}
+#w-box{flex:1;min-height:0;width:100%;display:grid;place-items:center;container-type:size}
+#w-grid{position:relative;width:min(100cqw,75cqh,430px);aspect-ratio:3/4;display:grid;grid-template-columns:repeat(6,1fr);touch-action:none;user-select:none;-webkit-user-select:none;background:var(--tile);border-radius:18px}
+#w-grid svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke-width:.2;stroke-linecap:round;stroke-linejoin:round}
+#w-grid button{position:relative;z-index:1;min-height:0;padding:0;border-radius:50%;margin:7%;aspect-ratio:1;display:grid;place-items:center;font-size:clamp(17px,7.4cqmin,32px);line-height:1;text-transform:uppercase;touch-action:none}
+#w-grid .t{background:var(--word);color:var(--wordink)}#w-grid .s{background:var(--near);color:var(--nearink)}
+#w-grid .h{box-shadow:0 0 0 3px var(--word)}#w-grid .sel{background:var(--ink);color:var(--bg)}
+.lt{stroke:var(--word)}.ls{stroke:var(--near)}.lsel{stroke:var(--ink)}.lh{stroke:var(--word);stroke-width:.06!important;stroke-dasharray:.12 .14}
+#w-foot>div{width:100%;max-width:560px;margin:0 auto;display:grid;gap:8px}
+#w-row{display:flex;gap:8px}
+#w-row button{flex:1;background:#fff;color:#3a0d1d;padding-inline:8px}
+#w-hint{position:relative;overflow:hidden;background:#ffffff26!important;color:#fff!important}
+#w-hint i{position:absolute;inset:0 auto 0 0;background:#1f5fa8;transition:width .2s}
+#w-hint span{position:relative}
+#w-hint.on{background:#ffd35c!important;color:#3a0d1d!important}#w-hint.on i{display:none}
+#w-verdict{margin:0;text-align:center;color:#f3cdd0}
+@media(max-height:590px){#w-main{padding-block:0 4px}#w-now{height:24px;line-height:24px;margin:0;font-size:18px}}

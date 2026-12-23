@@ -1,0 +1,1959 @@
+able:képes
+abode:lakóhely
+accept:elfogad
+ace:ász
+ache:fáj; fájdalom
+acid:sav
+acne:pattanás, akne
+acre:hold (kb. 0,4 hektár)
+across:keresztül, át
+act:cselekszik; tett; felvonás
+action:cselekvés, akció
+active:aktív, tevékeny
+add:hozzáad
+admin:rendszergazda, adminisztrátor
+admiral:tengernagy
+afford:megengedhet magának
+afraid:fél valamitől
+against:ellen
+age:kor, életkor
+aging:öregedés; öregedő
+aid:segítség; segít
+aide:segéd, tanácsadó
+aim:cél; céloz
+air:levegő
+algae:algák, moszat
+ally:szövetséges
+almost:majdnem
+aloe:aloé
+also:is, szintén
+alto:alt (hang)
+amour:szerelmi viszony
+anchor:horgony
+animal:állat
+another:egy másik, még egy
+ante:tét (pókerben)
+ape:emberszabású majom
+appeal:fellebbez; vonzerő
+approve:jóváhagy
+apt:találó, hajlamos
+aqua:víz; vízkék
+arc:ív
+arch:boltív
+area:terület
+aria:ária
+arm:kar; felfegyverez
+armed:fegyveres, felfegyverzett
+army:hadsereg
+arose:felmerült (arise)
+around:körül
+arse:segg
+art:művészet
+artist:művész
+ash:hamu; kőris
+ashes:hamu, hamvak
+ask:kérdez, kér
+ass:szamár; segg
+assay:fémvizsgálat
+assess:felmér, értékel
+assume:feltételez
+assure:biztosít valamiről
+atom:atom
+atrium:átrium
+attack:megtámad; támadás
+attend:részt vesz, jár valahová
+attract:vonz
+aunt:nagynéni
+aunty:nénike
+aura:aura
+auto:autó, automata
+away:el, távol
+ax:fejsze; megszüntet
+axle:tengely
+babe:kisbaba; baby
+baby:kisbaba
+back:hát; vissza
+backing:támogatás
+bag:táska, zsák
+bail:óvadék
+bait:csali
+bake:süt (sütőben)
+bale:bála
+ball:labda, golyó; bál
+ballot:szavazólap, szavazás
+balm:balzsam
+ban:betilt; tilalom
+band:zenekar; szalag
+bane:átok, megrontója valaminek
+bang:durranás; becsapódik
+bangs:frufru
+bank:bank; folyópart
+bantu:bantu
+bar:bár; rúd
+barb:tüske, szakáll (horgon)
+bard:bárd, dalnok
+bare:csupasz
+bark:ugat; fakéreg
+barn:pajta, csűr
+barrel:hordó
+basal:alapvető, bazális
+base:alap; bázis
+bass:basszus; sügér
+bat:denevér; ütő
+bate:csökkent, mérsékel
+bath:fürdőkád, fürdés
+bay:öböl
+bayou:mocsaras folyóág
+bead:gyöngy
+beak:csőr
+beam:gerenda; fénysugár; ragyog
+beans:bab
+bear:medve; elvisel
+beat:legyőz, ver; ütem
+beau:udvarló
+become:válik valamivé
+bed:ágy
+bee:méh
+beef:marhahús
+beer:sör
+beet:cékla, répa
+beg:koldul, könyörög
+being:lét; lény; levés
+bell:harang, csengő
+belle:szép nő, a bál királynője
+belt:öv
+bend:hajlít; kanyar
+bent:görbe, hajlott
+berg:jéghegy
+best:legjobb
+bet:fogad; fogadás
+betty:Betty (név)
+beyond:túl valamin
+bias:elfogultság
+bid:licitál, ajánlat
+bike:bicikli
+bile:epe
+bill:számla; törvényjavaslat
+billy:gumibot; bogrács
+bin:szemetes, láda
+bind:köt, összeköt
+bird:madár
+bit:darabka, kis rész; bit
+bitch:szuka; ribanc
+bite:harap; harapás
+bitter:keserű
+blob:paca, folt
+bloc:tömb (politikai)
+blonde:szőke (nő)
+blot:folt, paca
+blow:fúj; ütés
+blown:fújt, elfújt
+blue:kék
+blues:blues; lehangoltság
+blur:elhomályosít; homály
+boar:vadkan
+boat:csónak, hajó
+bob:bubifrizura; bólogat, ring
+bobby:rendőr (brit szleng)
+bode:jelent (jót, rosszat)
+body:test
+boil:forr, főz
+bolt:csavar; retesz; villám
+bomb:bomba
+bond:kötelék; kötvény
+bone:csont
+boner:merevedés; baklövés
+bong:kong; vízipipa
+boo:pfuj; kifütyül
+boob:cici; melléfog
+book:könyv; lefoglal
+boom:fellendülés; dörrenés
+boon:áldás, előny
+boot:csizma, bakancs
+border:határ; szegély
+bore:untat; fúr
+boss:főnök
+both:mindkettő
+bother:zavar; fárad vele
+bout:menet (küzdelemben); roham
+bow:meghajol; íj; masni
+bowl:tál
+box:doboz; bokszol
+boy:fiú
+brag:henceg
+bran:korpa
+brat:rosszcsont, kölyök
+bray:ordít (szamár)
+brew:főz (sört, teát)
+brim:karima, perem
+brock:borz
+broke:eltört (break); pénztelen
+brow:szemöldök, homlok
+buck:dollár; bak
+bud:rügy, bimbó
+buff:rajongó; fényesít
+bug:bogár; programhiba
+built:épített
+bulb:villanykörte; virághagyma
+bulk:tömeg, nagyja valaminek
+bull:bika
+bullet:golyó, lövedék
+bump:ütődés, púp; nekiütközik
+bunk:emeletes ágy, priccs
+burger:hamburger
+burke:eltussol
+burn:ég, éget
+burnt:megégett, égetett
+burr:bogáncs; érdes perem
+bus:busz
+bush:bokor
+bust:mellszobor; lebuktat
+busty:nagy mellű
+busy:elfoglalt
+butch:férfias (nő)
+butler:komornyik
+butt:fenék; csikk; tus
+button:gomb
+buy:vesz, vásárol
+byte:bájt
+cactus:kaktusz
+cafe:kávézó
+cage:ketrec
+cake:torta, sütemény
+call:hív, telefonál; hívás
+calm:nyugodt; megnyugtat
+cam:kamera; bütyök
+camera:fényképezőgép, kamera
+camp:tábor; táborozik
+campus:egyetemi terület
+can:tud, -hat, -het; konzervdoboz
+cancer:rák (betegség)
+cane:bot, nád
+cant:álszent beszéd; zsargon
+cap:sapka; kupak
+cape:köpeny; hegyfok
+capture:elfog, megragad
+car:autó
+card:kártya
+care:törődik; gondoskodás
+career:karrier, pálya
+carp:ponty; akadékoskodik
+carpet:szőnyeg
+cart:kocsi, kordé
+cartoon:rajzfilm, karikatúra
+case:eset; tok; ügy
+cast:szereposztás; dob, önt
+cat:macska
+cattle:szarvasmarha
+cave:barlang
+cede:átenged
+ceiling:mennyezet
+cell:sejt; cella
+census:népszámlálás
+cent:cent
+center:közép, központ
+centre:közép, központ (brit)
+certain:biztos; bizonyos
+chap:fickó; kicserepesedik
+char:elszenesít
+charge:felszámít; feltölt; vád
+chat:cseveg; csevegés
+chef:séf
+chew:rág
+chile:Chile
+chili:csilipaprika
+chin:áll (testrész)
+chip:chip; sült krumpli; letör
+choose:választ
+chop:aprít, vág
+cigarette:cigaretta
+circa:körülbelül
+cite:idéz, hivatkozik
+clam:kagyló
+clan:klán
+clap:tapsol
+classic:klasszikus
+claw:karom
+clay:agyag
+clearing:tisztás
+cleft:hasadék
+client:ügyfél
+clip:csipesz; videóklip
+clot:vérrög; megalvad
+clove:szegfűszeg
+club:klub; bunkósbot
+clue:nyom, támpont
+coal:szén
+coastal:tengerparti
+coat:kabát; bevonat
+cock:kakas
+code:kód
+coil:tekercs
+coin:érme
+coke:kóla; koksz
+cola:kóla
+cold:hideg; nátha
+collar:gallér; nyakörv
+colour:szín (brit)
+colt:csikó
+coma:kóma
+comb:fésű; fésül
+combo:kombináció; kis zenekar
+come:jön
+coming:jövő, érkező
+con:átverés; ellene szóló érv
+concentrate:összpontosít
+concern:aggodalom; érint
+concert:koncert
+cone:kúp; toboz; tölcsér
+coney:üregi nyúl
+constant:állandó
+contact:kapcsolat; kapcsolatba lép
+content:tartalom; elégedett
+contest:verseny
+coo:búg, turbékol
+cook:főz; szakács
+cool:hűvös; menő
+coon:mosómedve
+coop:tyúkól
+cope:megbirkózik vele
+copper:réz
+copy:másolat; másol
+cord:zsinór
+core:mag, lényeg
+cork:parafa, dugó
+corn:kukorica; gabona
+corner:sarok
+cost:kerül (valamennyibe); költség
+cotton:pamut
+counter:pult; számláló; ellenáll
+coup:puccs
+courage:bátorság
+course:tanfolyam; pálya; fogás
+courtesy:udvariasság
+cove:kis öböl
+cow:tehén
+coy:szemérmes, kacér
+crab:rák (állat)
+cram:bezsúfol; magol
+crap:szar, vacak
+create:létrehoz, alkot
+creative:kreatív
+crew:legénység, személyzet
+crib:kiságy
+crisis:válság
+crock:cserépedény
+croft:kis gazdaság (skót)
+crop:termény; körbevág
+crow:varjú
+cruise:hajóút
+cry:sír; kiált
+cube:kocka
+cue:végszó, jelzés; dákó
+cuff:mandzsetta
+cult:kultusz, szekta
+cup:csésze
+cupid:Ámor
+curb:járdaszegély; megfékez
+cure:gyógymód; gyógyít
+curl:hajfürt; göndörít
+cusp:csücsök; küszöb
+custody:őrizet; felügyeleti jog
+custom:szokás; egyedi
+cut:vág
+cute:cuki, aranyos
+cutting:vágás; éles, metsző
+cyst:ciszta
+dad:apu
+dale:völgy
+dam:gát
+damage:kár; károsít
+dame:hölgy; lovagi rangú nő
+damn:a fenébe; átkozott
+damp:nyirkos
+danger:veszély
+dare:merészel
+dark:sötét
+darn:stoppol; a manóba!
+darts:darts, célba dobás
+dash:rohan; gondolatjel; csipetnyi
+date:dátum; randi; datolya
+dated:elavult; keltezett
+dawn:hajnal
+day:nap (24 óra)
+dead:halott
+deadly:halálos
+deal:üzlet, alku; foglalkozik vele
+dealer:kereskedő
+dean:dékán
+dear:drága, kedves
+debate:vita; vitatkozik
+debt:adósság
+decent:tisztességes, rendes
+deck:fedélzet; kártyapakli
+deed:tett; okirat
+deem:ítél, tart valamilyennek
+deer:szarvas, őz
+define:meghatároz
+degree:fok; diploma
+delete:töröl
+deli:csemegebolt
+dell:kis völgy
+demand:kereslet; követel
+demo:bemutató; tüntetés
+den:odú; dolgozószoba
+dent:horpadás
+dental:fogászati
+deny:tagad
+desert:sivatag; elhagy
+deserve:megérdemel
+desk:íróasztal
+detail:részlet
+detect:észlel, felderít
+diabetes:cukorbetegség
+dial:tárcsáz; számlap
+dice:dobókocka; kockára vág
+die:meghal
+diesel:dízel
+diet:étrend, diéta
+dig:ás
+dildo:műpénisz
+dime:tízcentes
+dine:vacsorázik
+ding:csilingel; horpadás
+dinner:vacsora
+dip:bemárt; mártogatós
+dire:szörnyű, vészes
+direct:közvetlen; irányít
+dirk:skót tőr
+dirt:kosz, föld
+disc:korong, lemez
+dish:étel, fogás; tál
+disk:lemez
+display:kijelző; megjelenít
+dive:lemerül, fejest ugrik
+dixie:az USA déli államai
+dock:dokk; kiköt
+dog:kutya
+doing:csinálva; tett
+dole:munkanélküli-segély
+doll:baba
+dollar:dollár
+domain:terület, tartomány
+dome:kupola
+donation:adomány
+doom:végzet, pusztulás
+door:ajtó
+dope:kábítószer; menő
+dorm:kollégium
+dose:adag
+dot:pont, pötty
+double:dupla, kettős
+dove:galamb
+down:le, lefelé
+drag:húz, vonszol
+draw:rajzol; húz; döntetlen
+drawn:rajzolt, húzott (draw)
+dried:szárított
+drip:csepeg
+driver:sofőr, vezető
+drop:csepp; leejt
+drove:vezetett (drive); csorda
+drug:gyógyszer; kábítószer
+drum:dob
+drunk:részeg
+dry:száraz; szárít
+dual:kettős
+duck:kacsa; lebukik
+duct:csővezeték, csatorna
+dude:haver, pasi
+duel:párbaj
+duet:duett
+duke:herceg
+dull:unalmas; tompa
+dumb:buta; néma
+dump:szemétlerakó; kidob
+dune:dűne
+dunk:zsákol; belemárt
+dunno:nemtom, nem tudom
+dupe:rászed; balek
+dust:por
+dutch:holland
+duty:kötelesség; vám
+dyer:kelmefestő
+dying:haldokló
+dyke:töltés, gát
+each:minden egyes
+ear:fül
+earl:gróf
+earn:keres (pénzt), kiérdemel
+ease:könnyedség; enyhít
+east:kelet
+eastern:keleti
+easy:könnyű
+eat:eszik
+ebb:apály
+echo:visszhang
+edge:szél, perem; él
+edit:szerkeszt
+editor:szerkesztő
+editorial:vezércikk; szerkesztőségi
+effort:erőfeszítés
+egg:tojás
+ego:én, ego
+either:bármelyik (kettő közül); sem
+elf:manó, tünde
+else:más, egyéb
+emir:emír
+emit:kibocsát
+emotion:érzelem
+emotional:érzelmi
+empire:birodalom
+encounter:találkozás; összefut vele
+end:vég; befejez
+energy:energia
+engine:motor
+english:angol
+entire:egész, teljes
+epic:eposz; lenyűgöző
+era:korszak
+err:téved
+escort:kíséret; kísér
+essence:lényeg
+estate:birtok; hagyaték
+estimate:becslés; megbecsül
+ethics:etika
+ethnic:etnikai
+even:még ... is; egyenletes; páros
+ever:valaha
+evil:gonosz
+exam:vizsga
+exit:kijárat; kilép
+eye:szem
+face:arc; szembenéz
+fact:tény
+factor:tényező
+fade:elhalványul
+fail:megbukik, kudarcot vall
+fair:igazságos; vásár
+fake:hamis; hamisít
+fall:esik; ősz (US)
+fame:hírnév
+fan:rajongó; ventilátor
+fang:agyar, méregfog
+fanny:fenék; punci (brit szleng)
+fare:viteldíj
+farm:farm, gazdaság
+fart:fing; fingik
+fast:gyors; böjtöl
+fat:kövér; zsír
+fate:sors, végzet
+fatty:zsíros
+favour:szívesség (brit)
+fawn:őzgida; hízeleg
+fear:félelem; fél
+feat:hőstett, teljesítmény
+fee:díj, tandíj
+feed:etet
+feel:érez
+fell:esett (fall); kidönt (fát)
+felt:érzett (feel); filc
+fend:kivéd; gondoskodik magáról
+fern:páfrány
+feud:viszály
+fiat:rendelet
+fibre:rost, szál (brit írásmód)
+fife:síp, harántsíp
+fig:füge
+file:fájl, akta; reszelő
+fill:megtölt
+film:film
+finance:pénzügy; finanszíroz
+find:talál, megtalál
+fine:jó, remek; bírság
+fink:besúgó
+fire:tűz; kirúg
+firm:cég; szilárd
+firth:folyótorkolat (skót)
+fish:hal
+fisher:halász
+fist:ököl
+fit:illik, passzol; fitt
+fitch:görény
+fitness:erőnlét, fitnesz
+five:öt
+fives:ötösök; labdajáték
+fix:megjavít, rögzít
+fixed:rögzített; megjavított
+flag:zászló
+flap:csapkod; szárny, fül (borítéké)
+flat:lapos; lakás
+flaw:hiba, fogyatékosság
+flea:bolha
+flee:menekül
+flip:megfordít, átpördít
+flop:bukás, kudarc
+flow:folyik; áramlás
+flown:repült (fly)
+fly:repül; légy
+foam:hab
+foil:fólia; meghiúsít
+fold:hajt, összehajt; redő
+folio:fólió
+folks:emberek; család
+font:betűtípus
+food:étel
+fool:bolond; becsap
+foot:lábfej; láb (30,48 cm)
+ford:gázló
+fork:villa; elágazás
+form:forma; űrlap; alakít
+fort:erőd
+fortune:vagyon; szerencse
+foster:nevel, gondoz; előmozdít
+foul:szabálytalanság; undorító
+fox:róka
+fray:kirojtosodik; csetepaté
+free:szabad; ingyenes
+freedom:szabadság
+freeze:fagy, megfagy
+fret:aggódik, rágódik
+fries:sült krumpli
+fritz:német (gúnynév)
+frog:béka
+from:-tól, -ből, -ról
+fry:süt (zsiradékban)
+fuel:üzemanyag
+full:tele, teljes
+fume:füst, gőz; dühöng
+fund:alap (pénz); finanszíroz
+fungus:gomba
+funk:funky zene
+fuse:biztosíték; gyújtózsinór
+gage:mérőműszer; zálog
+gain:nyer, szerez; nyereség
+gait:járás(mód)
+gala:díszünnepély, gála
+gale:erős szél, vihar
+gall:epe; pimaszság
+game:játék; vad
+gang:banda
+gap:rés, hézag
+garage:garázs
+garb:öltözet
+garden:kert
+garth:kolostorudvar
+gas:gáz; benzin
+gasp:zihál, eláll a lélegzete
+gate:kapu
+gather:összegyűjt, összegyűlik
+gay:meleg (homoszexuális)
+gaze:mereven néz, bámul
+gear:felszerelés; sebességfokozat
+gene:gén
+generous:nagylelkű
+genoa:Genova; nagy vitorla
+genuine:valódi, őszinte
+germ:baktérium, csíra
+german:német
+get:kap, szerez
+gift:ajándék
+gill:kopoltyú
+gilt:aranyozás, aranyozott
+girl:lány
+girly:lányos
+gist:lényeg
+give:ad
+given:adott
+glad:örül, boldog
+glee:öröm, vidámság
+glen:szűk völgy
+glow:izzik, ragyog
+glue:ragasztó
+goal:cél; gól
+goat:kecske
+god:isten
+going:menés, menő
+gold:arany
+golf:golf
+gong:gong
+gonna:fog (going to)
+goods:áru, javak
+goon:verőember
+gore:alvadt vér; felöklel
+gospel:evangélium
+goth:gót
+gout:köszvény
+gown:estélyi ruha, talár
+grab:megragad
+grad:végzős, diplomás
+gram:gramm
+gray:szürke
+greek:görög
+grey:szürke
+grid:rács, hálózat
+grin:vigyorog
+grip:szorítás, fogás; megmarkol
+grit:kőpor; elszántság
+grow:nő, növeszt
+grown:megnőtt, felnőtt
+grub:lárva; kaja
+guilty:bűnös
+gulf:öböl; szakadék
+gull:sirály
+gun:fegyver, pisztoly
+guru:guru
+gust:széllökés
+gut:bél; zsigeri
+guy:pasas, srác
+gypsy:cigány (ma sokaknak sértő)
+hack:feltör (rendszert); vagdal
+hail:jégeső; üdvözöl
+hair:haj, szőr
+half:fél
+hall:terem, előszoba
+halo:glória
+halt:megáll
+ham:sonka
+hand:kéz
+handle:kezel; fogantyú
+hang:lóg, akaszt
+hard:kemény, nehéz
+hare:mezei nyúl
+harm:kár, ártalom; árt
+harp:hárfa
+harry:zaklat, gyötör
+hart:szarvasbika
+hat:kalap
+hate:utál, gyűlöl
+hatred:gyűlölet
+haul:vontat; zsákmány
+haw:galagonya
+hawk:héja, sólyom
+hay:széna
+haze:pára, köd
+head:fej
+heal:gyógyul, gyógyít
+heap:halom, kupac
+hear:hall
+heard:hallott
+heat:hő, forróság
+heed:megfogad, figyelembe vesz
+heel:sarok (lábé, cipőé)
+height:magasság
+heir:örökös
+hell:pokol
+hello:szia, helló
+helm:kormánykerék (hajóé)
+help:segít; segítség
+herb:gyógynövény, fűszernövény
+herd:csorda, nyáj
+here:itt, ide
+hero:hős
+hex:átok, rontás
+hick:vidéki bugris
+hide:elrejt, elrejtőzik; irha
+high:magas
+hike:túra; túrázik
+hill:domb
+hind:hátsó; szarvastehén
+hint:célzás, tipp
+hip:csípő; menő
+hire:felvesz (munkára); bérel
+hit:üt, eltalál; sláger
+hive:méhkas
+hobo:csavargó
+hold:tart, fog
+holder:tartó; birtokos
+hole:lyuk
+home:otthon
+homeless:hajléktalan
+hone:csiszol, élesít
+honest:őszinte, becsületes
+hood:kapucsni, csuklya
+hoof:pata
+hook:kampó, horog
+hoop:karika, abroncs
+hop:szökdécsel; komló
+hope:remél; remény
+horn:szarv; kürt, duda
+horny:begerjedt; szarus
+hose:tömlő, slag
+host:házigazda; műsorvezető
+hot:forró
+hour:óra (60 perc)
+how:hogyan
+howl:üvölt, vonít
+huff:fújtat; megsértődés
+hug:megölel; ölelés
+huge:hatalmas
+hull:hajótest
+humble:szerény, alázatos
+hump:púp
+hungry:éhes
+hunk:nagy darab; jóképű pasi
+hunt:vadászik
+hunter:vadász
+hurt:fáj; megsebesít
+hydro:víz-, vízerőmű
+hymn:himnusz, egyházi ének
+hype:felhajtás
+ice:jég
+icing:cukormáz
+icon:ikon
+icy:jeges
+idea:ötlet
+idle:tétlen
+idol:bálvány, példakép
+ill:beteg
+inch:hüvelyk (2,54 cm)
+include:tartalmaz
+increase:növekszik, növel
+indeed:valóban
+ink:tinta
+inn:fogadó
+insert:beilleszt
+install:telepít, felszerel
+instead:helyette, inkább
+instrument:hangszer; műszer
+intend:szándékozik
+intense:intenzív, heves
+intent:szándék
+inter:eltemet
+interact:kölcsönhatásba lép
+interaction:kölcsönhatás
+into:-ba, -be
+invest:befektet
+invite:meghív
+ion:ion
+ionic:ionos; ión
+iron:vas; vasaló
+island:sziget
+isle:sziget
+item:tétel, tárgy
+ivy:borostyán (növény)
+jack:emelő; bubi (kártya)
+jade:jáde
+jail:börtön
+jam:lekvár; dugó
+japan:Japán
+jar:befőttesüveg
+java:jávai; kávé (szleng)
+jaw:állkapocs
+jealous:féltékeny
+jeep:dzsip
+jenny:nőstény szamár
+jerk:ránt; bunkó
+jerry:Jerry (név); német katona (régi szleng)
+jesse:Jesszé
+jest:tréfa; tréfál
+jesus:Jézus
+jimmy:feszítővas; feltör
+jock:sportoló srác
+join:csatlakozik, összeköt
+joke:vicc; viccel
+jolt:rázkódik; lökés
+judas:júdás, áruló
+jump:ugrik; ugrás
+junk:kacat, lom
+jury:esküdtszék
+keel:hajógerinc
+keen:lelkes; éles
+keep:megtart, tart
+kelly:Kelly (név)
+key:kulcs; billentyű
+khan:kán
+kick:rúg; rúgás
+kid:gyerek, kölyök
+kill:megöl
+kiln:égetőkemence
+kind:kedves; fajta
+king:király
+kink:csomó, hurok; hóbort
+kit:felszerelés, készlet
+kite:papírsárkány
+kiwi:kivi
+knee:térd
+knit:köt (kötőtűvel)
+knob:gomb, kilincsgomb
+knot:csomó
+know:tud, ismer
+kraft:csomagolópapír
+labour:munka (brit)
+lace:csipke; cipőfűző
+lack:hiány; hiányzik
+laden:megrakott
+lady:hölgy
+lair:odú, vacok
+laird:skót földesúr
+lake:tó
+lama:láma (szerzetes)
+lamb:bárány
+lame:béna, gyenge; sánta
+lamp:lámpa
+land:föld, ország; leszáll
+lane:sáv; keskeny út
+lap:kör (pályán); öl
+lark:pacsirta; móka
+last:utolsó; tart (ideig)
+late:késő, késik
+latter:utóbbi
+lava:láva
+law:törvény, jog
+lawn:gyep, pázsit
+lax:laza, hanyag
+lay:fektet, lerak
+lazy:lusta
+leach:kioldódik, kilúgoz
+lead:vezet; ólom
+leaf:falevél, levél
+leak:szivárog; szivárgás
+lean:nekidől, hajol; sovány
+leap:ugrik, szökken
+leather:bőr (anyag)
+lecture:előadás
+left:bal; elhagyott (leave)
+leg:láb
+lend:kölcsönad
+lens:lencse (optikai)
+less:kevesebb
+lesser:kisebb, csekélyebb
+let:hagy, enged
+liar:hazug ember
+liberty:szabadság
+license:engedély, jogosítvány
+lick:nyal
+lie:hazudik; fekszik; hazugság
+lien:zálogjog
+life:élet
+lift:felemel; lift
+lighting:világítás
+like:szeret, kedvel; mint
+likely:valószínű
+limb:végtag
+lime:zöldcitrom; mész
+limp:sántít; petyhüdt
+line:vonal; sor
+linear:lineáris
+link:kapcsolat; hivatkozás
+lion:oroszlán
+lip:ajak
+list:lista
+listen:hallgat, figyel
+litre:liter (brit írásmód)
+live:él, lakik; élő
+load:megrak; rakomány
+loading:betöltés, rakodás
+loaf:vekni
+loan:kölcsön
+lobe:fülcimpa; lebeny
+location:hely, helyszín
+lock:zár; bezár
+loft:padlás, tetőtér
+log:rönk; napló
+logan:ingókő
+logo:logó
+long:hosszú
+look:néz; kinézet
+loom:szövőszék; felsejlik
+loop:hurok, ciklus
+loot:zsákmány; fosztogat
+lord:úr
+lose:elveszít
+loss:veszteség
+lot:sok; telek
+loud:hangos
+louis:Lajos
+love:szeret; szerelem
+lovely:kedves, gyönyörű
+low:alacsony
+luck:szerencse
+lull:szélcsend; elringat
+lump:csomó, dudor
+lung:tüdő
+lupus:lupusz (betegség)
+lure:csábít; csali
+lurk:leselkedik
+lust:vágy, kéj
+lying:hazudó; fekvő
+lynch:meglincsel
+mace:buzogány; szerecsendió-virág
+maid:szobalány
+mail:posta, levél
+main:fő, legfontosabb
+make:csinál, készít
+male:hím, férfi
+mall:bevásárlóközpont
+malt:maláta
+mama:mama
+mamma:mama
+man:férfi, ember
+manage:boldogul; irányít
+manager:vezető, menedzser
+mane:sörény
+many:sok
+map:térkép
+mar:elcsúfít, tönkretesz
+mare:kanca
+marge:margarin
+margin:margó; árrés
+marine:tengeri; tengerészgyalogos
+mark:jel; osztályzat; megjelöl
+mart:piac, áruház
+marvel:csoda; csodálkozik
+mask:maszk
+mass:tömeg; mise
+mast:árboc
+master:mester; elsajátít
+mate:társ, haver
+mater:anya (régies)
+math:matek
+maths:matek
+maze:labirintus
+meal:étkezés
+mean:jelent; gonosz; átlag
+means:eszköz; jelent (mean)
+measure:mér; intézkedés
+meat:hús
+medium:közeg, médium; közepes
+meet:találkozik
+melt:olvad, olvaszt
+memo:feljegyzés
+mend:megjavít
+mental:szellemi, lelki
+menu:étlap, menü
+mere:puszta, csupán
+merle:feketerigó
+mesa:táblahegy
+mess:rendetlenség
+metre:méter (brit írásmód)
+might:-hat, -het, lehet hogy; erő
+mike:mikrofon
+mile:mérföld
+milk:tej; fej
+mill:malom
+mime:pantomim
+mind:elme; bán
+mine:enyém; bánya; akna
+mink:nyérc
+mint:menta; pénzverde
+miss:hiányzik; elszalaszt; kisasszony
+missy:kisasszony
+mist:köd, pára
+mistake:hiba, tévedés
+mite:atka
+mitt:kesztyű
+mix:kever; keverék
+mixed:vegyes, kevert
+moan:nyög; panaszkodik
+moat:várárok
+mob:csőcselék
+mock:kigúnyol; ál-
+mode:mód
+moderate:mérsékelt
+mold:penész; öntőforma
+molly:kényeskedő; ecstasy (szleng)
+mom:anyu
+momma:mama
+monk:szerzetes
+monster:szörny
+moo:múú; bőg (tehén)
+mood:hangulat, kedv
+moon:hold
+moor:láp, fennsík; kiköt
+moot:vitás, elméleti
+morn:reggel (költői)
+moron:hülye, idióta
+morse:morze
+moth:molylepke
+motion:mozgás; indítvány
+mould:penész; öntőforma (brit írásmód)
+move:mozog, mozgat; költözik
+mow:füvet nyír
+much:sok
+muck:trágya, mocsok
+mule:öszvér
+mum:anyu (brit)
+muse:múzsa; mereng
+musk:pézsma
+must:kell, muszáj
+mute:néma; elnémít
+myself:magam, magamat
+myth:mítosz, tévhit
+nail:köröm; szög
+name:név; elnevez
+nancy:Nancy (név); nőies férfi (sértő)
+nation:nemzet
+nationwide:országos
+native:anyanyelvi; őslakos
+natural:természetes
+nature:természet
+nave:templomhajó
+navy:haditengerészet
+near:közel, közeli
+neck:nyak
+need:szüksége van rá; szükséglet
+negro:néger (ma sértő)
+neither:egyik sem
+nerd:kocka, stréber
+nest:fészek
+net:háló; nettó
+neutral:semleges
+new:új
+news:hírek
+newt:gőte
+next:következő
+nice:kedves, szép
+nicely:szépen
+nick:karcolás, rovátka; elcsen
+nine:kilenc
+node:csomópont
+none:egyik sem, semennyi
+nook:zug, sarok
+noon:dél (12 óra)
+nope:nem (laza)
+norm:norma, szabály
+nose:orr
+notable:figyelemre méltó
+note:jegyzet; hangjegy; észrevesz
+noted:neves; megjegyzett
+nothing:semmi
+notice:észrevesz; értesítés
+noun:főnév
+nude:meztelen; akt
+null:semmis, nulla
+numb:zsibbadt
+nut:dió; anyacsavar
+oak:tölgy
+oath:eskü
+obey:engedelmeskedik
+obtain:megszerez
+occupation:foglalkozás; megszállás
+odd:furcsa; páratlan
+odds:esélyek
+odor:szag
+ogre:emberevő óriás
+oil:olaj
+okay:rendben
+old:öreg, régi
+omen:ómen, előjel
+omit:kihagy
+once:egyszer
+one:egy
+ongoing:folyamatban lévő
+only:csak
+onto:rá, -ra, -re
+opal:opál
+open:nyitott; kinyit
+opt:választ, dönt valami mellett
+option:lehetőség, opció
+oral:szóbeli; száj-
+ordering:rendelés
+ore:érc
+organic:bio, szerves
+ours:a miénk
+out:ki, kint
+outlet:konnektor; márkabolt
+outlook:kilátások; szemlélet
+oval:ovális
+oven:sütő
+over:felett, át; vége
+owe:tartozik valamivel
+owing:tartozó, esedékes
+own:saját; birtokol
+pace:tempó; lépés
+pack:csomagol; csomag; falka
+packing:csomagolás
+pact:egyezmény, paktum
+pad:párna, betét
+padre:tábori lelkész
+page:oldal
+pain:fájdalom
+pair:pár
+pale:sápadt, halvány
+palm:tenyér; pálma
+palsy:bénulás
+pan:serpenyő
+pane:ablaktábla
+pang:nyilalló fájdalom
+pants:nadrág; alsónadrág (brit)
+papa:papa
+par:névérték; egyenlő szint
+parent:szülő
+paris:Párizs
+park:park; parkol
+part:rész; elválik
+pasha:pasa
+pass:elhalad; átmegy (vizsgán); átad
+passage:átjáró; szövegrészlet
+past:múlt; mellett el
+pastor:lelkész
+pat:megpaskol
+patent:szabadalom
+path:ösvény, út
+pattern:minta
+pave:kikövez
+paw:mancs
+pawn:zálogba ad; gyalog (sakk)
+pay:fizet; fizetés
+peak:csúcs
+pear:körte
+peat:tőzeg
+peck:csipked, csíp (madár)
+peek:kukucskál
+peel:hámoz; héj
+peep:kukucskál
+peer:kortárs, egyenrangú; fürkész
+pen:toll
+penis:pénisz, hímvessző
+pension:nyugdíj
+percent:százalék
+perks:juttatások, extra előnyök
+perm:dauer
+perry:körtebor
+pest:kártevő
+pet:háziállat; simogat
+peter:Péter; fokozatosan elfogy
+petit:kis, csekély
+phrase:kifejezés, szókapcsolat
+pick:választ, szed
+pie:pite
+pier:móló
+pig:disznó
+pike:csuka; lándzsa
+pile:halom, rakás
+pill:tabletta
+pimp:strici
+pin:gombostű; tű
+pine:fenyő; sóvárog
+ping:pittyen; megpingel
+pink:rózsaszín
+pint:pint (kb. fél liter)
+pipe:cső; pipa
+pit:gödör
+plan:terv; tervez
+play:játszik; színdarab
+player:játékos
+plea:könyörgés, kérelem
+please:kérem
+plot:cselekmény; összeesküvés
+plow:eke; szánt
+ploy:csel, fogás
+plug:dugó, csatlakozó; bedug
+plum:szilva
+plus:plusz
+ply:réteg; űz (mesterséget)
+podium:dobogó, pódium
+poem:vers
+poet:költő
+poison:méreg
+poke:megbök
+pole:rúd, pózna; sark
+poll:közvélemény-kutatás, szavazás
+pond:kis tó
+pool:medence; közös alap
+poop:kaki
+poor:szegény
+pope:pápa
+pore:pórus
+pork:sertéshús
+porn:pornó
+port:kikötő
+pose:pózol; póz
+possess:birtokol
+post:posta; oszlop; közzétesz
+pot:fazék; cserép
+potter:fazekas
+pour:tölt, önt
+praise:dicsér; dicséret
+pray:imádkozik
+prayer:ima
+precise:pontos
+predict:megjósol
+premier:miniszterelnök; első osztályú
+prepare:előkészít, felkészül
+pretty:csinos; elég(gé)
+prey:zsákmány, préda
+prick:megszúr; szúrás
+priest:pap
+prison:börtön
+pro:profi; mellette szóló érv
+prod:megbök, noszogat
+prom:végzős bál
+promise:ígéret; ígér
+prop:kellék; megtámaszt
+proper:megfelelő, rendes
+protein:fehérje
+protest:tiltakozik; tüntetés
+pry:kíváncsiskodik; felfeszít
+psych:felpörget; pszicho-
+pubic:szemérem-
+puck:korong (hoki)
+puff:pöfékel; fuvallat
+puke:hány
+pull:húz
+pulp:pép, gyümölcshús
+puma:puma
+pump:pumpa, szivattyú
+punk:punk; semmirekellő
+punt:elrúg; lapos fenekű csónak
+pure:tiszta
+pursue:törekszik rá; üldöz
+pussy:cica; punci
+put:tesz, rak
+putt:gurít (golf)
+quad:négyes; quad
+quay:rakpart
+queer:furcsa; queer
+quid:font (szleng)
+quit:abbahagy, kilép
+race:verseny; faj (emberi)
+racial:faji
+rack:állvány, polc
+radius:sugár (köré)
+raft:tutaj
+rage:düh, tombolás
+raid:rajtaütés, razzia
+rail:korlát; sín
+rain:eső; esik
+rake:gereblye
+ram:kos; nekihajt
+ramp:rámpa
+randy:begerjedt
+rank:rang; rangsorol
+rant:kifakad, dühösen szónokol
+rap:rap; kopogás
+rape:megerőszakolás; repce
+rare:ritka
+rarely:ritkán
+rat:patkány
+rate:arány, díj; értékel
+rather:inkább, meglehetősen
+rating:értékelés, minősítés
+rave:rave-buli; áradozik
+ray:sugár; rája
+read:olvas
+reader:olvasó
+real:igazi, valódi
+realise:rájön, ráébred
+reap:arat
+rear:hátsó; felnevel
+reason:ok, indok
+receive:kap, megkap
+receiver:vevő, címzett
+recent:legutóbbi, friss
+recon:felderítés
+record:felvétel, feljegyzés; rekord
+red:piros, vörös
+redo:újracsinál
+reduce:csökkent
+reed:nád
+reef:zátony
+reel:orsó; tántorog
+regard:tekint valaminek; tisztelet
+regime:rezsim, rendszer
+region:régió, vidék
+regret:megbán; megbánás
+reins:gyeplő
+relate:kapcsolódik; elmesél
+relative:rokon; viszonylagos
+rely:támaszkodik valamire
+remain:marad
+remote:távoli; távirányító
+rent:bérleti díj; bérel
+rental:bérlés
+repair:megjavít; javítás
+repeat:ismétel
+replace:kicserél, helyettesít
+report:jelentés; jelent
+require:igényel, megkövetel
+rescue:megment; mentés
+resident:lakos
+resort:üdülőhely; folyamodik valamihez
+respect:tisztelet; tisztel
+rest:pihen; maradék
+restore:helyreállít
+result:eredmény
+retail:kiskereskedelem
+retain:megtart
+retire:nyugdíjba megy
+retreat:visszavonul
+return:visszatér; visszaad
+rev:felpörget (motort)
+reveal:felfed, elárul
+review:értékelés, felülvizsgálat
+rhine:Rajna
+rice:rizs
+rich:gazdag
+rick:boglya, kazal
+rid:megszabadít valamitől
+ride:lovagol, utazik (járművön)
+riff:gitártéma, riff
+rift:hasadék; szakadás
+ring:gyűrű; csenget
+rink:korcsolyapálya
+riot:zavargás
+rip:széttép
+ripe:érett
+rise:felkel, emelkedik
+risk:kockázat
+rite:szertartás
+ritual:rituálé, szertartás
+road:út
+roam:barangol
+roar:üvölt, ordít
+rob:kirabol
+robe:köntös, talár
+rock:szikla; rock; ringat
+rocket:rakéta
+rod:rúd, pálca
+roger:vettem! (rádión)
+role:szerep
+roll:gurul, teker; zsemle
+roman:római
+rondo:rondó
+roof:tető
+rook:bástya (sakk); vetési varjú
+room:szoba; hely
+root:gyökér
+rope:kötél
+rose:rózsa
+roster:névsor, beosztás
+rout:megfutamít; veszett vereség
+row:sor; evez
+rowan:berkenye
+rubber:gumi
+rude:udvariatlan, goromba
+rue:megbán
+ruff:nyakfodor
+ruin:rom; tönkretesz
+rule:szabály; uralkodik
+rump:far, hátsó
+run:fut; működtet
+rune:rúna
+rung:létrafok; csengetett (ring)
+rupee:rúpia
+rush:rohan; roham
+russia:Oroszország
+rust:rozsda
+ruth:könyörület (régies)
+saber:szablya, kard
+sabre:szablya, kard
+sack:zsák; kirúg
+sacred:szent
+sad:szomorú
+safe:biztonságos; széf
+saga:saga, hosszú történet
+sage:zsálya; bölcs
+sahib:úr (indiai megszólítás)
+sail:vitorla; vitorlázik
+sake:valaminek a kedvéért; szaké
+sale:eladás; leárazás
+sales:értékesítés, eladások
+sally:kirohanás; szellemes megjegyzés
+salt:só
+same:ugyanaz
+sammy:Sammy (név)
+sand:homok
+sane:épeszű
+sari:szári
+save:megment; megtakarít
+savoy:kelkáposzta
+saw:fűrész; látott (see)
+sax:szaxofon
+say:mond
+scam:átverés
+scan:beolvas, átfut
+scar:sebhely, heg
+school:iskola
+scrum:tolongás (rögbi)
+scum:söpredék; hab, lepedék
+sea:tenger
+seal:fóka; pecsét; lezár
+seam:varrás, varrat
+sear:hirtelen megsüt, perzsel
+season:évszak, idény
+seat:ülés, ülőhely
+secret:titok; titkos
+sect:szekta
+sector:szektor, ágazat
+secure:biztonságos; biztosít
+see:lát
+seed:mag
+seek:keres
+seem:tűnik, látszik
+seer:látnok
+seine:Szajna; kerítőháló
+select:kiválaszt
+self:maga, önmaga
+sell:elad
+seller:eladó
+semen:ondó
+senate:szenátus
+send:küld
+senior:idősebb, rangidős
+serge:szerzs (szövet)
+serial:sorozat-, soros
+series:sorozat
+serious:komoly
+service:szolgáltatás
+set:beállít; készlet
+setting:beállítás; helyszín
+settle:letelepedik; elrendez
+several:több, számos
+sew:varr
+sex:szex; nem
+shag:hosszú szálú (szőnyeg); dug
+sham:színlelés, szemfényvesztés
+shed:fészer; levet, hullat
+shelter:menedék
+shin:sípcsont
+ship:hajó; szállít
+shit:szar
+shoe:cipő
+shook:megrázott (shake)
+shop:bolt; vásárol
+shot:lövés; felvétel
+show:mutat; műsor
+shun:kerül, messze elkerül
+shut:becsuk; csukott
+shy:félénk, szégyenlős
+sick:beteg
+side:oldal
+sift:szitál, átrostál
+sigh:sóhajt; sóhaj
+sigma:szigma
+sign:tábla, jel; aláír
+signature:aláírás
+silent:csendes, néma
+silk:selyem
+silo:siló
+simple:egyszerű
+sin:bűn
+sine:szinusz
+sing:énekel
+singer:énekes
+single:egyetlen; egyedülálló
+sink:elsüllyed; mosogató
+sir:uram
+sire:felség; nemz
+sissy:puhány (sértő)
+sit:ül
+site:helyszín; webhely
+size:méret
+sketch:vázlat
+skew:torzít; ferde
+ski:sí; síel
+skid:megcsúszik, farol
+skim:lefölöz; átfut (szöveget)
+skin:bőr
+skip:kihagy; szökdécsel
+skit:rövid tréfás jelenet
+sky:ég, égbolt
+slab:lap, tömb (kőé)
+slag:salak
+slam:becsap, bevág
+slap:pofon; megpofoz
+slave:rabszolga
+slay:megöl
+sled:szánkó
+slight:csekély, enyhe
+slim:karcsú, vékony
+slip:megcsúszik
+slit:felhasít; rés
+slot:nyílás, rés; időpont
+slow:lassú
+slug:meztelen csiga
+slum:nyomornegyed
+slur:becsmérlő szó; elmosódva beszél
+slut:ribanc
+sly:ravasz
+smog:szmog
+smooth:sima
+snag:bökkenő
+snap:elpattan; csettint
+snipe:szalonka; orvul lő
+snow:hó; havazik
+snug:kényelmes, meghitt
+soak:áztat
+soap:szappan
+soar:szárnyal
+sock:zokni
+soda:szóda, üdítő
+sofa:kanapé
+soft:puha, lágy
+soil:talaj
+sole:talp; egyetlen
+solo:szóló, egyedül
+some:néhány, valamennyi
+son:fia valakinek
+song:dal
+sonny:fiacskám
+soon:hamarosan
+soot:korom
+sore:fájó; seb
+sort:fajta; szortíroz
+soul:lélek
+soup:leves
+sour:savanyú
+southern:déli
+sow:vet; koca
+spam:levélszemét; löncshús
+span:időtartam, fesztáv; átível
+spar:bokszedzést tart; rúd
+spat:szóváltás
+speaker:beszélő, szónok; hangszóró
+spent:elköltött (spend); kimerült
+sperm:sperma
+spin:pörög, forgat
+spit:köp; nyál
+spoke:beszélt (speak); küllő
+spot:folt; hely; észrevesz
+spread:terjed, terjeszt; ken
+spur:sarkantyú; ösztönöz
+spy:kém; kémkedik
+stab:leszúr, megkésel
+stag:szarvasbika
+staid:higgadt, komoly
+stance:álláspont; testtartás
+star:csillag; sztár
+starter:előétel; indító
+static:statikus
+station:állomás
+statue:szobor
+status:állapot, helyzet
+stave:donga; elhárít (off)
+stay:marad
+stead:valakinek a helye
+steady:egyenletes, stabil
+stein:söröskorsó
+stem:szár; ered valamiből
+step:lépés; lép
+stew:pörkölt, ragu
+stir:kever; megmozdul
+stole:lopott (steal); stóla
+stop:megáll, abbahagy; megálló
+storage:tárolás, raktár
+stow:elrak, eltesz
+strain:megerőltetés; törzs (vírusé)
+street:utca
+stress:stressz; hangsúly
+strict:szigorú
+strike:sztrájk; csapás; lecsap
+stroke:agyvérzés; simogat; ütés
+stub:csonk, szelvény
+stuck:megragadt, elakadt
+stud:szegecs; tenyészmén
+student:diák
+studio:stúdió
+stun:elkábít, megdöbbent
+stylus:érintőceruza, íróvessző
+sub:csere(játékos); tengeralattjáró
+subtle:finom, árnyalatnyi
+such:ilyen, olyan
+suck:szív, szopogat
+sue:beperel
+suit:öltöny; illik neki
+sum:összeg
+summer:nyár
+sun:nap (égitest)
+sunset:naplemente
+sure:biztos
+surf:szörfözik; hullámverés
+swami:hindu tanító
+swan:hattyú
+swap:cserél
+swat:lecsap, agyoncsap
+sway:ringatózik; befolyásol
+swede:karórépa; svéd ember
+swim:úszik
+swiss:svájci
+sworn:esküdt, eskü alatti
+tablet:tabletta; táblagép
+tack:rajzszög, apró szög
+tackle:megbirkózik vele; szereléssel támad
+taco:taco
+tactics:taktika
+tag:címke; fogócska
+tail:farok
+take:visz, vesz, elvesz
+taken:elvett; foglalt
+taker:elfogadó, vevő
+tale:mese, történet
+talent:tehetség
+talk:beszél; beszélgetés
+tall:magas
+tame:szelíd; megszelídít
+tammy:skót gyapjúsapka
+tan:barnaság; lebarnul
+tang:csípős íz
+tank:tartály; harckocsi
+tap:csap; megkopogtat
+tape:szalag, ragasztószalag
+tar:kátrány
+target:cél, célpont
+tart:gyümölcsös pite; fanyar
+task:feladat
+tattoo:tetoválás
+tax:adó
+taxi:taxi
+tea:tea
+teal:kékeszöld; csörgőréce
+team:csapat
+tear:könny; eltép
+tech:technika
+teenage:tizenéves
+teeth:fogak
+tell:mond, elmond
+telly:tévé
+temp:ideiglenes munkaerő
+temple:templom; halánték
+tend:hajlamos rá; gondoz
+tender:gyengéd, puha
+tent:sátor
+term:kifejezés; időszak, félév
+terms:feltételek; kifejezések
+terra:föld
+terror:rettegés, terror
+terry:frottír
+test:teszt, próba
+texas:Texas
+text:szöveg; SMS-t ír
+than:mint, -nál, -nél
+that:az; hogy; amely
+thaw:felolvad
+theater:színház (US)
+thee:téged (régies)
+them:őket
+then:akkor, aztán
+theory:elmélet
+therapy:terápia
+thesis:szakdolgozat, tézis
+they:ők
+thin:vékony; híg
+thine:tied (régies)
+this:ez
+thong:szíj; tanga
+thou:te (régies)
+thread:cérna, szál
+threat:fenyegetés, veszély
+threshold:küszöb
+thug:gengszter, verőlegény
+thus:így, ezért
+tick:pipa; ketyeg; kullancs
+tide:árapály, dagály
+tie:nyakkendő; köt; döntetlen
+tier:szint, sor
+tiff:kis összezördülés
+tile:csempe, cserép
+till:-ig, ameddig; pénztárgép
+tilt:megdönt, billen
+time:idő; alkalom
+times:-szor, -szer, -ször; idők
+timing:időzítés
+tin:ón; konzervdoboz
+ting:cseng
+tint:árnyalat; színez
+tiny:apró
+tip:borravaló; tanács; hegye valaminek
+tire:elfárad, fáraszt; gumiabroncs
+titty:cici
+toad:varangy
+tobacco:dohány
+toe:lábujj
+toil:robotol; nehéz munka
+toll:útdíj; veszteség
+tomb:sír, síremlék
+tome:vastag könyv
+tommy:angol közkatona (szleng)
+ton:tonna
+tone:hangnem; árnyalat
+tong:kínai titkos társaság
+tonga:Tonga; kétkerekű kocsi
+tongue:nyelv (testrész)
+tool:szerszám, eszköz
+toot:dudál
+top:tető, csúcs; felső
+tort:jogsértés, vétkes károkozás
+torture:kínzás; kínoz
+tote:cipel; nagy táska
+tour:túra, körút
+tourist:turista
+tout:felhajt, reklámoz
+tow:vontat
+town:város
+toy:játék (tárgy)
+tragic:tragikus
+tram:villamos
+trans:transznemű; transz-
+trap:csapda
+trauma:trauma
+tray:tálca
+treaty:szerződés, egyezmény
+tree:fa
+trek:hosszú gyalogút
+tribute:tiszteletadás
+tried:próbált (try); bevált
+trigger:ravasz (fegyveré); kivált
+trim:nyír, levág; ápolt
+trio:trió
+trip:utazás, kirándulás; megbotlik
+triple:hármas, háromszoros
+trot:üget
+true:igaz
+truss:rácsos tartó; összekötöz
+try:próbál
+tsar:cár
+tube:cső; metró (London)
+tuck:bedug, betűr
+tuft:pamacs, csomó
+tuna:tonhal
+tune:dallam; hangol
+tunnel:alagút
+turf:gyep
+turn:fordul; forduló
+turner:esztergályos
+twain:kettő (régies)
+twig:gally
+twin:iker
+twins:ikrek
+type:típus; gépel
+tyre:gumiabroncs
+ugly:csúnya
+unable:képtelen
+undo:visszacsinál, kibont
+unit:egység
+unless:hacsak nem
+up:fel, felfelé
+urge:késztetés; sürget
+urgent:sürgős
+use:használ
+user:felhasználó
+uterus:méh (szerv)
+utterly:teljesen
+vacuum:vákuum; porszívózik
+vale:völgy
+vase:váza
+vast:hatalmas
+veal:borjúhús
+veer:hirtelen irányt vált
+vehicle:jármű
+veil:fátyol
+vein:véna, ér
+vent:szellőzőnyílás; kiadja mérgét
+venus:Vénusz
+verb:ige
+vest:mellény
+via:át, keresztül, útján
+vial:fiola
+vibes:hangulat, kisugárzás
+vice:bűn, rossz szokás; helyettes
+vie:verseng
+view:kilátás; nézet; megtekint
+vile:hitvány, undorító
+vine:szőlőtő, kúszónövény
+visa:vízum
+vision:látás; elképzelés
+viva:éljen; szóbeli vizsga
+void:űr; érvénytelen
+volt:volt (mértékegység)
+vote:szavaz; szavazat
+vow:fogadalom; megfogad
+wade:gázol (vízben)
+wage:munkabér; háborút visel
+wages:munkabér
+wait:vár
+wake:felébred, felébreszt
+wales:Wales
+walk:sétál; séta
+walker:gyalogos, sétáló
+wall:fal
+wand:varázspálca
+want:akar
+war:háború
+ward:kórterem; gyámolt
+ware:áru
+warm:meleg
+warn:figyelmeztet
+warp:elgörbít, torzít
+wart:szemölcs
+wash:mos
+wasp:darázs
+watt:watt
+wave:hullám; integet
+wax:viasz
+way:út, mód
+weak:gyenge
+wealth:gazdagság, vagyon
+wear:visel, hord
+wee:pici; pisil
+weed:gyom, gaz
+week:hét (7 nap)
+weep:sír, zokog
+weight:súly
+weir:duzzasztógát
+weld:hegeszt
+well:jól; kút
+welsh:walesi
+west:nyugat
+wet:nedves, vizes
+what:mi, mit
+when:mikor; amikor
+whey:tejsavó
+whim:szeszély
+whip:ostor; felver (habot)
+whoop:ujjong
+whore:kurva
+wick:kanóc
+wide:széles
+widely:széles körben
+wife:feleség
+wight:ember, lény (régies)
+wild:vad
+will:fog (jövő idő); akarat; végrendelet
+willy:kuki (szleng)
+wilt:hervad
+win:nyer
+wind:szél (légmozgás); teker
+wine:bor
+wing:szárny
+wink:kacsint
+wipe:letöröl
+wire:drót, vezeték
+wise:bölcs
+with:-val, -vel
+wolf:farkas
+womb:anyaméh
+wont:szokás (régies)
+woo:udvarol
+wood:fa (anyag); erdő
+wool:gyapjú
+word:szó
+work:munka; dolgozik
+worker:munkás, dolgozó
+worm:kukac, féreg
+would:-na, -ne (feltételes mód)
+woven:szövött
+wow:hűha!
+wrap:becsomagol
+wren:ökörszem (madár)
+writ:bírósági végzés
+writer:író
+xerox:fénymásol
+yahoo:bugris; juhé!
+yank:ránt, rántás
+yard:udvar; yard
+yarn:fonal; mese
+yawn:ásít
+year:év
+yell:ordít, kiabál
+yelp:felvonyít
+yes:igen
+yogi:jógi
+yoke:iga, járom
+yolk:tojássárgája
+your:a te/ti ...-d, -tok
+zero:nulla
+zinc:cink
+zone:zóna, övezet
+zoom:suhan; ráközelít
